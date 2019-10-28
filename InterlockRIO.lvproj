@@ -1,15 +1,6 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
 <Project Type="Project" LVVersion="19008000">
 	<Property Name="SMProvider.SMVersion" Type="Int">201310</Property>
-	<Property Name="varPersistentID:{1496F32F-C4D8-4168-93CA-E60C7C4615DE}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/CrowB Unlock Timer</Property>
-	<Property Name="varPersistentID:{227180F6-5A3F-47CB-96F1-29BF8665A117}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/Coil Current</Property>
-	<Property Name="varPersistentID:{48D83CE5-9CB7-4C26-A26D-FBD63358A342}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/Sensitivity Range</Property>
-	<Property Name="varPersistentID:{7D63A3CE-8C73-4112-B447-52DFFAD4B809}" Type="Ref">/32TInterlockRIO/Chassis/Real-Time Scan Resources/User-Defined Variables/STOP</Property>
-	<Property Name="varPersistentID:{90857D9E-DA0A-431D-9E4D-0069166B98CE}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/Switchbox Var</Property>
-	<Property Name="varPersistentID:{92BEF00C-52BF-4AC1-97D3-1F1C28B2F097}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/LHe Lvls</Property>
-	<Property Name="varPersistentID:{AD891636-C995-4A81-AB13-EBF64404827F}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/Quench Loop</Property>
-	<Property Name="varPersistentID:{D0A1F8B2-6675-491A-977B-EC7FC577052D}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/Loop Timers RT0</Property>
-	<Property Name="varPersistentID:{D804ABC6-E630-4193-9448-73CF5C05360D}" Type="Ref">/32TInterlockRIO/Interlock Network Variables.lvlib/Status</Property>
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="IOScan.Faults" Type="Str"></Property>
 		<Property Name="IOScan.NetVarPeriod" Type="UInt">100</Property>
@@ -37,6 +28,15 @@
 				<Item Name="_ArrWfmsToData.vi" Type="VI" URL="/&lt;vilib&gt;/sound2/lvsound2.llb/_ArrWfmsToData.vi"/>
 				<Item Name="_Get Sound Error From Return Value.vi" Type="VI" URL="/&lt;vilib&gt;/sound2/lvsound2.llb/_Get Sound Error From Return Value.vi"/>
 				<Item Name="_GetConfiguration.vi" Type="VI" URL="/&lt;vilib&gt;/sound2/lvsound2.llb/_GetConfiguration.vi"/>
+				<Item Name="CFReleaseString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFString.llb/CFReleaseString.vi"/>
+				<Item Name="CFReleaseURL.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFReleaseURL.vi"/>
+				<Item Name="CFStringCreate.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFString.llb/CFStringCreate.vi"/>
+				<Item Name="CFStringGetCString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFString.llb/CFStringGetCString.vi"/>
+				<Item Name="CFStringGetLength.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFString.llb/CFStringGetLength.vi"/>
+				<Item Name="CFStringRef.ctl" Type="VI" URL="/&lt;vilib&gt;/Platform/CFString.llb/CFStringRef.ctl"/>
+				<Item Name="CFURLCopyFileSystemPath.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLCopyFileSystemPath.vi"/>
+				<Item Name="CFURLCreateWithFileSystemPath.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLCreateWithFileSystemPath.vi"/>
+				<Item Name="CFURLRef.ctl" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLRef.ctl"/>
 				<Item Name="Path To Command Line String.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Path To Command Line String.vi"/>
 				<Item Name="PathToUNIXPathString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/PathToUNIXPathString.vi"/>
 				<Item Name="Play Sound File.vi" Type="VI" URL="/&lt;vilib&gt;/sound2/lvsound2.llb/Play Sound File.vi"/>
@@ -72,7 +72,10 @@
 				<Item Name="Sound Output Write (U8).vi" Type="VI" URL="/&lt;vilib&gt;/sound2/lvsound2.llb/Sound Output Write (U8).vi"/>
 				<Item Name="Sound Output Write.vi" Type="VI" URL="/&lt;vilib&gt;/sound2/lvsound2.llb/Sound Output Write.vi"/>
 			</Item>
-			<Item Name="lvsound2.dll" Type="Document" URL="/&lt;resource&gt;/lvsound2.dll"/>
+			<Item Name="CoreFoundation.framework" Type="Document" URL="CoreFoundation.framework">
+				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
+			</Item>
+			<Item Name="lvsound2.framework" Type="Document" URL="/&lt;resource&gt;/lvsound2.framework"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
@@ -1326,8 +1329,21 @@ AddOutputFilter chunkFilter
 				</Item>
 			</Item>
 		</Item>
+		<Item Name="Get Errors.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Model 4x0/Get Errors.vi"/>
+		<Item Name="Get Programmer Current.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Model 4x0/Get Programmer Current.vi"/>
 		<Item Name="Interlock Network Variables.lvlib" Type="Library" URL="../Interlock Network Variables.lvlib"/>
+		<Item Name="Set Coil Constant.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Model 4x0/Set Coil Constant.vi"/>
+		<Item Name="Set Field Ramp Rate.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Model 4x0/Set Field Ramp Rate.vi"/>
+		<Item Name="Set Target Current.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Model 4x0/Set Target Current.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
+			<Item Name="instr.lib" Type="Folder">
+				<Item Name="430_GPIB_Command.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Common VIs/430_GPIB_Command.vi"/>
+				<Item Name="430_GPIB_Query.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Common VIs/430_GPIB_Query.vi"/>
+				<Item Name="430_RS232_Command.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Common VIs/430_RS232_Command.vi"/>
+				<Item Name="430_RS232_Query.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Common VIs/430_RS232_Query.vi"/>
+				<Item Name="430_TCP_Command.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Common VIs/430_TCP_Command.vi"/>
+				<Item Name="430_TCP_Query.vi" Type="VI" URL="/&lt;instrlib&gt;/AMI/Common VIs/430_TCP_Query.vi"/>
+			</Item>
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="BuildHelpPath.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/BuildHelpPath.vi"/>
 				<Item Name="Check Special Tags.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Check Special Tags.vi"/>
@@ -1357,6 +1373,7 @@ AddOutputFilter chunkFilter
 				<Item Name="Set Bold Text.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Set Bold Text.vi"/>
 				<Item Name="Set String Value.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Set String Value.vi"/>
 				<Item Name="Simple Error Handler.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Simple Error Handler.vi"/>
+				<Item Name="subTimeDelay.vi" Type="VI" URL="/&lt;vilib&gt;/express/express execution control/TimeDelayBlock.llb/subTimeDelay.vi"/>
 				<Item Name="TagReturnType.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/TagReturnType.ctl"/>
 				<Item Name="TCP Listen Internal List.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/tcp.llb/TCP Listen Internal List.vi"/>
 				<Item Name="TCP Listen List Operations.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/tcp.llb/TCP Listen List Operations.ctl"/>
@@ -1365,12 +1382,14 @@ AddOutputFilter chunkFilter
 				<Item Name="Three Button Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog.vi"/>
 				<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
+				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
+				<Item Name="Write Delimited Spreadsheet (I64).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (I64).vi"/>
+				<Item Name="Write Delimited Spreadsheet (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (string).vi"/>
+				<Item Name="Write Delimited Spreadsheet.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet.vi"/>
+				<Item Name="Write Spreadsheet String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Spreadsheet String.vi"/>
 			</Item>
-			<Item Name="Get Errors.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 430/Get Errors.vi"/>
 			<Item Name="Get Helium Level.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 1700/Get Helium Level.vi"/>
 			<Item Name="Get Remote Helium Units.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 1700/Get Remote Helium Units.vi"/>
-			<Item Name="Get Target Current.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 430/Get Target Current.vi"/>
-			<Item Name="Get Voltage Limit.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 430/Get Voltage Limit.vi"/>
 			<Item Name="NiFpgaLv.dll" Type="Document" URL="NiFpgaLv.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
@@ -1397,6 +1416,7 @@ AddOutputFilter chunkFilter
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_version.build" Type="Int">23</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1405,14 +1425,13 @@ AddOutputFilter chunkFilter
 				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
-				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="SourceCount" Type="Int">2</Property>
 				<Property Name="Source[0].itemID" Type="Str">{8FB3737C-AF4F-4AE8-BAC1-76704A1157FF}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/32TInterlockRIO/RT Software/Interlock_RT_host.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
-				<Property Name="SourceCount" Type="Int">2</Property>
 				<Property Name="TgtF_fileDescription" Type="Str">My Real-Time Application</Property>
 				<Property Name="TgtF_internalName" Type="Str">My Real-Time Application</Property>
 				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2017 </Property>
