@@ -23,6 +23,7 @@
 		<Property Name="IOScan.Priority" Type="UInt">9</Property>
 		<Property Name="IOScan.ReportModeConflict" Type="Bool">true</Property>
 		<Property Name="IOScan.StartEngineOnDeploy" Type="Bool">false</Property>
+		<Property Name="NI.SortType" Type="Int">1</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.tcp.enabled" Type="Bool">false</Property>
@@ -95,6 +96,7 @@
 		<Property Name="host.TargetCPUID" Type="UInt">8</Property>
 		<Property Name="host.TargetOSID" Type="UInt">8</Property>
 		<Property Name="mathScriptPath" Type="Str">C:\Users\sth\Documents\LabVIEW Data</Property>
+		<Property Name="NI.SortType" Type="Int">1</Property>
 		<Property Name="target.cleanupVisa" Type="Bool">true</Property>
 		<Property Name="target.Deployment_DownloadInstallerPath" Type="Path"></Property>
 		<Property Name="target.Deployment_SilentInstallation" Type="Bool">false</Property>
@@ -236,7 +238,6 @@ DirectoryIndex index.htm
 			<Property Name="crio.ProgrammingMode" Type="Str">fpga</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
 			<Property Name="crio.Type" Type="Str">cRIO-9064</Property>
-			<Property Name="NI.SortType" Type="Int">3</Property>
 			<Item Name="FPGA Target" Type="FPGA Target">
 				<Property Name="AutoRun" Type="Bool">false</Property>
 				<Property Name="configString.guid" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}resource=/Sleep;0;ReadMethodType=bool;WriteMethodType=bool{004470F9-D6F5-4717-84FB-408BC9AEFB5B}resource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=bool{03F1BD59-14B0-4559-88D6-32CD36C00B10}resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{03FA0986-D763-48D9-80F1-881595123072}resource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}resource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{10E44829-4445-4DCF-904A-BCC7B8BFED4B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool{12A2BF3C-728D-450F-8F8E-7C879B0CD733}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]{1496056A-3F5E-4679-B876-0444C26E95BE}resource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}resource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}resource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{1569505A-5C21-4C3A-A1DA-890AD4019DB5}resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool{1D42E97C-2F11-4973-9805-A72C0CF31D20}resource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool{20F8C83D-764A-4C39-91DF-3448F99FAE28}resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{297CEA70-BFB6-4907-B969-3FE2E18C81F3}resource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=bool{36DB19EA-3141-48BA-B3A3-6B5043CB5803}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=bool{37370C2B-E7B9-4E11-B06F-AA01002E66CE}resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{39F06F0E-94A5-47B6-A386-181D9CC9DE80}resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{40D382DF-4A5B-48CF-913D-4E1974E2919E}resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{41D61521-A128-48A4-A575-46222FFA7EFC}resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8{447A65B6-E6C0-4069-80E4-55005324C894}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=bool{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}resource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5210560F-6E03-41ED-AD76-9963F14A685F}resource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool{53A2EB1E-98AD-495A-86CB-9ABB2453A4A1}/name=STOP/datatype=0/direction=0/index=0{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}resource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}ArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}resource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{634C2BCB-E9B1-4998-B201-52965F11803B}resource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool{6A558776-4431-47B5-A333-384070112147}resource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=bool{72359F85-4C49-4E93-AE2B-1247057992BF}resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=bool{736B5492-9A50-4334-971A-FBCFE29B6607}resource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool{74308F91-9B69-4E5E-B947-70125926C710}resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7CE765D4-BA59-4320-BC8D-552A007C8BBA}resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7D45D3A2-2C80-4DE5-96DA-11BA41160282}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}resource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{843A881F-7880-49C9-9ECC-2B9023BE6C22}resource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{84CB1728-800A-4698-81C8-27B6D4F1A516}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]{852469A3-4A2D-4DFB-BDB3-727CF2907540}resource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}resource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=bool{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{92D95B80-FFB7-4081-B50F-259868D8C48E}resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}resource=/Chassis Temperature;0;ReadMethodType=i16{A06C0003-0A11-45FC-8FF7-AC45A0698769}resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}resource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}resource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}resource=/Scan Clock;0;ReadMethodType=bool{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=bool{B9DAE8AF-B395-410D-917F-89E1240B8894}resource=/System Reset;0;ReadMethodType=bool;WriteMethodType=bool{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32{BD72C44A-D3DB-4362-B798-80A507B64050}resource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool{BFA34898-DA12-4A09-87AF-25C3C259F35B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=bool{C3F0DF63-7E1F-46C1-8659-DE4412E07174}resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=bool{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=bool{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}resource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool{D979A6F8-B081-4EB3-94DD-C8EB64471166}resource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool{DC4F6711-C01E-4343-9150-9D908B34EB8D}resource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}resource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E089BDCF-2D94-489A-84AD-360C297F1CB2}resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E0B6680B-2F1B-47D1-9E56-8201F18148D9}ResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}resource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool{E37519DE-316C-48FC-B2EE-F31FC816D884}resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E41ADC1E-C532-4695-B156-73BD59ABDDAC}resource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=bool{EB55F332-A1CB-47A4-A71F-C5C80B02E150}resource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F72E546B-7D33-4975-B7A9-8B249F1813C7}resource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{FD255F14-98A6-460A-8BE8-EFEB3A30C215}resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolcRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]</Property>
@@ -248,52 +249,52 @@ DirectoryIndex index.htm
 </CLIPDeclarationSet></Property>
 				<Property Name="NI.LV.FPGA.CompileConfigString" Type="Str">cRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA</Property>
 				<Property Name="NI.LV.FPGA.Version" Type="Int">6</Property>
-				<Property Name="NI.SortType" Type="Int">3</Property>
 				<Property Name="Resource Name" Type="Str">RIO0</Property>
 				<Property Name="SWEmulationSubMode" Type="UInt">0</Property>
 				<Property Name="SWEmulationVIPath" Type="Path"></Property>
 				<Property Name="Target Class" Type="Str">cRIO-9064</Property>
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
 				<Property Name="Top-Level Timing Source Is Default" Type="Bool">true</Property>
-				<Item Name="Chassis I/O" Type="Folder">
-					<Item Name="Chassis Temperature" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+				<Item Name="Modules" Type="Folder">
+					<Item Name="Chassis I/O" Type="Folder">
+						<Item Name="Chassis Temperature" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/Chassis Temperature</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}</Property>
-					</Item>
-					<Item Name="Scan Clock" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}</Property>
+						</Item>
+						<Item Name="Scan Clock" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/Scan Clock</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}</Property>
-					</Item>
-					<Item Name="Sleep" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}</Property>
+						</Item>
+						<Item Name="Sleep" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/Sleep</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}</Property>
-					</Item>
-					<Item Name="System Reset" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}</Property>
+						</Item>
+						<Item Name="System Reset" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/System Reset</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{B9DAE8AF-B395-410D-917F-89E1240B8894}</Property>
-					</Item>
-					<Item Name="USER FPGA LED" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{B9DAE8AF-B395-410D-917F-89E1240B8894}</Property>
+						</Item>
+						<Item Name="USER FPGA LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -308,637 +309,637 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}</Property>
+						</Item>
 					</Item>
-				</Item>
-				<Item Name="Mod1" Type="Folder">
-					<Item Name="HTS LEM" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI0</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{F72E546B-7D33-4975-B7A9-8B249F1813C7}</Property>
-					</Item>
-					<Item Name="LTS LEM" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI1</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}</Property>
-					</Item>
-					<Item Name="Quench Loop" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI2</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{DC4F6711-C01E-4343-9150-9D908B34EB8D}</Property>
-					</Item>
-					<Item Name="HTS Shunt" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI3</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{297CEA70-BFB6-4907-B969-3FE2E18C81F3}</Property>
-					</Item>
-					<Item Name="4" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+					<Item Name="Mod1" Type="Folder">
+						<Item Name="4" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI4</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{7CE765D4-BA59-4320-BC8D-552A007C8BBA}</Property>
-					</Item>
-					<Item Name="5" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{7CE765D4-BA59-4320-BC8D-552A007C8BBA}</Property>
+						</Item>
+						<Item Name="5" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI5</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{40D382DF-4A5B-48CF-913D-4E1974E2919E}</Property>
-					</Item>
-					<Item Name="6" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{40D382DF-4A5B-48CF-913D-4E1974E2919E}</Property>
+						</Item>
+						<Item Name="6" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI6</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{E37519DE-316C-48FC-B2EE-F31FC816D884}</Property>
-					</Item>
-					<Item Name="7" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{E37519DE-316C-48FC-B2EE-F31FC816D884}</Property>
+						</Item>
+						<Item Name="7" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI7</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}</Property>
-					</Item>
-					<Item Name="8" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}</Property>
+						</Item>
+						<Item Name="8" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI8</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}</Property>
-					</Item>
-					<Item Name="9" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}</Property>
+						</Item>
+						<Item Name="9" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI9</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}</Property>
-					</Item>
-					<Item Name="10" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}</Property>
+						</Item>
+						<Item Name="10" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI10</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}</Property>
-					</Item>
-					<Item Name="11" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}</Property>
+						</Item>
+						<Item Name="11" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI11</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}</Property>
-					</Item>
-					<Item Name="Mod1/AI12" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI12</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{A06C0003-0A11-45FC-8FF7-AC45A0698769}</Property>
-					</Item>
-					<Item Name="Mod1/AI13" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI13</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}</Property>
-					</Item>
-					<Item Name="Mod1/AI14" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI14</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{39F06F0E-94A5-47B6-A386-181D9CC9DE80}</Property>
-					</Item>
-					<Item Name="Mod1/AI15" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod1/AI15</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}</Property>
-					</Item>
-					<Item Name="16 Battery Voltage" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}</Property>
+						</Item>
+						<Item Name="16 Battery Voltage" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI16</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}</Property>
-					</Item>
-					<Item Name="17 Battery ground resistor V" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}</Property>
+						</Item>
+						<Item Name="17 Battery ground resistor V" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI17</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}</Property>
-					</Item>
-					<Item Name="18 Switchbox 1 Contactor Out" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}</Property>
+						</Item>
+						<Item Name="18 Switchbox 1 Contactor Out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI18</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}</Property>
-					</Item>
-					<Item Name="19 Switchbox 2 Contactor Out" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}</Property>
+						</Item>
+						<Item Name="19 Switchbox 2 Contactor Out" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI19</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{843A881F-7880-49C9-9ECC-2B9023BE6C22}</Property>
-					</Item>
-					<Item Name="20 LHe Level 1" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{843A881F-7880-49C9-9ECC-2B9023BE6C22}</Property>
+						</Item>
+						<Item Name="20 LHe Level 1" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI20</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{E089BDCF-2D94-489A-84AD-360C297F1CB2}</Property>
-					</Item>
-					<Item Name="21LHe Level 2" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{E089BDCF-2D94-489A-84AD-360C297F1CB2}</Property>
+						</Item>
+						<Item Name="21LHe Level 2" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI21</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}</Property>
-					</Item>
-					<Item Name="22" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}</Property>
+						</Item>
+						<Item Name="22" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI22</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{03F1BD59-14B0-4559-88D6-32CD36C00B10}</Property>
-					</Item>
-					<Item Name="23 Protection Logic Power Alarm" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{03F1BD59-14B0-4559-88D6-32CD36C00B10}</Property>
+						</Item>
+						<Item Name="23 Protection Logic Power Alarm" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI23</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}</Property>
-					</Item>
-					<Item Name="Mod1/AI24" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}</Property>
+						</Item>
+						<Item Name="HTS LEM" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI0</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{F72E546B-7D33-4975-B7A9-8B249F1813C7}</Property>
+						</Item>
+						<Item Name="HTS Shunt" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI3</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{297CEA70-BFB6-4907-B969-3FE2E18C81F3}</Property>
+						</Item>
+						<Item Name="LTS LEM" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI1</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}</Property>
+						</Item>
+						<Item Name="Mod1/AI12" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI12</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{A06C0003-0A11-45FC-8FF7-AC45A0698769}</Property>
+						</Item>
+						<Item Name="Mod1/AI13" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI13</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}</Property>
+						</Item>
+						<Item Name="Mod1/AI14" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI14</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{39F06F0E-94A5-47B6-A386-181D9CC9DE80}</Property>
+						</Item>
+						<Item Name="Mod1/AI15" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI15</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}</Property>
+						</Item>
+						<Item Name="Mod1/AI24" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI24</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}</Property>
-					</Item>
-					<Item Name="Mod1/AI25" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}</Property>
+						</Item>
+						<Item Name="Mod1/AI25" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI25</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{20F8C83D-764A-4C39-91DF-3448F99FAE28}</Property>
-					</Item>
-					<Item Name="Mod1/AI26" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{20F8C83D-764A-4C39-91DF-3448F99FAE28}</Property>
+						</Item>
+						<Item Name="Mod1/AI26" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI26</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}</Property>
-					</Item>
-					<Item Name="Mod1/AI27" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}</Property>
+						</Item>
+						<Item Name="Mod1/AI27" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI27</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}</Property>
-					</Item>
-					<Item Name="Mod1/AI28" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}</Property>
+						</Item>
+						<Item Name="Mod1/AI28" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI28</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}</Property>
-					</Item>
-					<Item Name="Mod1/AI29" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}</Property>
+						</Item>
+						<Item Name="Mod1/AI29" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI29</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{37370C2B-E7B9-4E11-B06F-AA01002E66CE}</Property>
-					</Item>
-					<Item Name="Mod1/AI30" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{37370C2B-E7B9-4E11-B06F-AA01002E66CE}</Property>
+						</Item>
+						<Item Name="Mod1/AI30" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI30</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}</Property>
-					</Item>
-					<Item Name="Mod1/AI31" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}</Property>
+						</Item>
+						<Item Name="Mod1/AI31" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod1/AI31</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}</Property>
+						</Item>
+						<Item Name="Quench Loop" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod1/AI2</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{DC4F6711-C01E-4343-9150-9D908B34EB8D}</Property>
+						</Item>
 					</Item>
-				</Item>
-				<Item Name="Mod2" Type="Folder">
-					<Item Name="0 Reset Rt0 Button" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+					<Item Name="Mod2" Type="Folder">
+						<Item Name="0 Reset Rt0 Button" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO0</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{1D42E97C-2F11-4973-9805-A72C0CF31D20}</Property>
-					</Item>
-					<Item Name="1 Reset RTO Power" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{1D42E97C-2F11-4973-9805-A72C0CF31D20}</Property>
+						</Item>
+						<Item Name="1 Reset RTO Power" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO1</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{6A558776-4431-47B5-A333-384070112147}</Property>
-					</Item>
-					<Item Name="2 Crowbar Unlock Key" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{6A558776-4431-47B5-A333-384070112147}</Property>
+						</Item>
+						<Item Name="2 Crowbar Unlock Key" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO2</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{5210560F-6E03-41ED-AD76-9963F14A685F}</Property>
-					</Item>
-					<Item Name="3 Crowbar Unlock Power" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{5210560F-6E03-41ED-AD76-9963F14A685F}</Property>
+						</Item>
+						<Item Name="3 Crowbar Unlock Power" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO3</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}</Property>
-					</Item>
-					<Item Name="4 Quench Loop OK LED" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}</Property>
+						</Item>
+						<Item Name="4 Quench Loop OK LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO4</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}</Property>
-					</Item>
-					<Item Name="5 Crowbar Unlock Safe Current LED" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}</Property>
+						</Item>
+						<Item Name="5 Crowbar Unlock Safe Current LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO5</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}</Property>
-					</Item>
-					<Item Name="6 Ramp to Zero LED" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}</Property>
+						</Item>
+						<Item Name="6 Ramp to Zero LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO6</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}</Property>
-					</Item>
-					<Item Name="7 Crowbar LED" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}</Property>
+						</Item>
+						<Item Name="7 Crowbar LED" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO7</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}</Property>
-					</Item>
-					<Item Name="8 Ramp to Zero Button" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}</Property>
+						</Item>
+						<Item Name="8 Ramp to Zero Button" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO8</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{004470F9-D6F5-4717-84FB-408BC9AEFB5B}</Property>
-					</Item>
-					<Item Name="9 Ramp to Zero Button Power" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{004470F9-D6F5-4717-84FB-408BC9AEFB5B}</Property>
+						</Item>
+						<Item Name="9 Ramp to Zero Button Power" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO9</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{634C2BCB-E9B1-4998-B201-52965F11803B}</Property>
-					</Item>
-					<Item Name="10 Watchdog Petting" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{634C2BCB-E9B1-4998-B201-52965F11803B}</Property>
+						</Item>
+						<Item Name="10 Watchdog Petting" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO10</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{852469A3-4A2D-4DFB-BDB3-727CF2907540}</Property>
-					</Item>
-					<Item Name="11 none" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{852469A3-4A2D-4DFB-BDB3-727CF2907540}</Property>
+						</Item>
+						<Item Name="11 none" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO11</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}</Property>
-					</Item>
-					<Item Name="12 Switchbox 1 Interlock" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}</Property>
+						</Item>
+						<Item Name="12 Switchbox 1 Interlock" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO12</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{EB55F332-A1CB-47A4-A71F-C5C80B02E150}</Property>
-					</Item>
-					<Item Name="13 Switchbox 2 Interlock" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{EB55F332-A1CB-47A4-A71F-C5C80B02E150}</Property>
+						</Item>
+						<Item Name="13 Switchbox 2 Interlock" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO13</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}</Property>
-					</Item>
-					<Item Name="14 Protection Logic Power Alarm Power" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}</Property>
+						</Item>
+						<Item Name="14 Protection Logic Power Alarm Power" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO14</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{03FA0986-D763-48D9-80F1-881595123072}</Property>
-					</Item>
-					<Item Name="15 Close Switchbox 2 Contactor" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{03FA0986-D763-48D9-80F1-881595123072}</Property>
+						</Item>
+						<Item Name="15 Close Switchbox 2 Contactor" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO15</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{736B5492-9A50-4334-971A-FBCFE29B6607}</Property>
-					</Item>
-					<Item Name="Mod2/DIO7:0" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO7:0</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}</Property>
-					</Item>
-					<Item Name="Mod2/DIO15:8" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO15:8</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{74308F91-9B69-4E5E-B947-70125926C710}</Property>
-					</Item>
-					<Item Name="16 HTS Crowbar Status" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{736B5492-9A50-4334-971A-FBCFE29B6607}</Property>
+						</Item>
+						<Item Name="16 HTS Crowbar Status" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO16</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{BD72C44A-D3DB-4362-B798-80A507B64050}</Property>
-					</Item>
-					<Item Name="17 LTS Crowbar Status" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{BD72C44A-D3DB-4362-B798-80A507B64050}</Property>
+						</Item>
+						<Item Name="17 LTS Crowbar Status" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO17</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}</Property>
-					</Item>
-					<Item Name="18 Interlock Petting" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}</Property>
+						</Item>
+						<Item Name="18 Interlock Petting" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO18</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{D979A6F8-B081-4EB3-94DD-C8EB64471166}</Property>
-					</Item>
-					<Item Name="19 Battery monitor Alarm" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{D979A6F8-B081-4EB3-94DD-C8EB64471166}</Property>
+						</Item>
+						<Item Name="19 Battery monitor Alarm" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO19</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{1496056A-3F5E-4679-B876-0444C26E95BE}</Property>
-					</Item>
-					<Item Name="20 Battery Alarm Power" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{1496056A-3F5E-4679-B876-0444C26E95BE}</Property>
+						</Item>
+						<Item Name="20 Battery Alarm Power" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO20</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{E41ADC1E-C532-4695-B156-73BD59ABDDAC}</Property>
-					</Item>
-					<Item Name="Mod2/DIO21" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO21</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{FD255F14-98A6-460A-8BE8-EFEB3A30C215}</Property>
-					</Item>
-					<Item Name="Mod2/DIO22" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO22</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}</Property>
-					</Item>
-					<Item Name="Mod2/DIO23" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO23</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{72359F85-4C49-4E93-AE2B-1247057992BF}</Property>
-					</Item>
-					<Item Name="Mod2/DIO23:16" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO23:16</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{41D61521-A128-48A4-A575-46222FFA7EFC}</Property>
-					</Item>
-					<Item Name="Mod2/DIO24" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO24</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{C3F0DF63-7E1F-46C1-8659-DE4412E07174}</Property>
-					</Item>
-					<Item Name="Mod2/DIO25" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO25</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}</Property>
-					</Item>
-					<Item Name="Mod2/DIO26" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO26</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}</Property>
-					</Item>
-					<Item Name="Mod2/DIO27" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO27</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}</Property>
-					</Item>
-					<Item Name="Mod2/DIO28" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO28</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}</Property>
-					</Item>
-					<Item Name="Mod2/DIO29" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
-   <Attribute name="resource">
-   <Value>/crio_Mod2/DIO29</Value>
-   </Attribute>
-</AttributeSet>
-</Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}</Property>
-					</Item>
-					<Item Name="22 Secondary QD Tc Bit 0" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{E41ADC1E-C532-4695-B156-73BD59ABDDAC}</Property>
+						</Item>
+						<Item Name="22 Secondary QD Tc Bit 0" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO30</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}</Property>
-					</Item>
-					<Item Name="23 Secondary QD Tc Bit 1" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}</Property>
+						</Item>
+						<Item Name="23 Secondary QD Tc Bit 1" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO31</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{1569505A-5C21-4C3A-A1DA-890AD4019DB5}</Property>
-					</Item>
-					<Item Name="Mod2/DIO31:0" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{1569505A-5C21-4C3A-A1DA-890AD4019DB5}</Property>
+						</Item>
+						<Item Name="Mod2/DIO7:0" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO7:0</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}</Property>
+						</Item>
+						<Item Name="Mod2/DIO15:8" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO15:8</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{74308F91-9B69-4E5E-B947-70125926C710}</Property>
+						</Item>
+						<Item Name="Mod2/DIO21" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO21</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{FD255F14-98A6-460A-8BE8-EFEB3A30C215}</Property>
+						</Item>
+						<Item Name="Mod2/DIO22" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO22</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}</Property>
+						</Item>
+						<Item Name="Mod2/DIO23" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO23</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{72359F85-4C49-4E93-AE2B-1247057992BF}</Property>
+						</Item>
+						<Item Name="Mod2/DIO23:16" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO23:16</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{41D61521-A128-48A4-A575-46222FFA7EFC}</Property>
+						</Item>
+						<Item Name="Mod2/DIO24" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO24</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{C3F0DF63-7E1F-46C1-8659-DE4412E07174}</Property>
+						</Item>
+						<Item Name="Mod2/DIO25" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO25</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}</Property>
+						</Item>
+						<Item Name="Mod2/DIO26" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO26</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}</Property>
+						</Item>
+						<Item Name="Mod2/DIO27" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO27</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}</Property>
+						</Item>
+						<Item Name="Mod2/DIO28" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO28</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}</Property>
+						</Item>
+						<Item Name="Mod2/DIO29" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+   <Attribute name="resource">
+   <Value>/crio_Mod2/DIO29</Value>
+   </Attribute>
+</AttributeSet>
+</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}</Property>
+						</Item>
+						<Item Name="Mod2/DIO31:0" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO31:0</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}</Property>
-					</Item>
-					<Item Name="Mod2/DIO31:24" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}</Property>
+						</Item>
+						<Item Name="Mod2/DIO31:24" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="resource">
    <Value>/crio_Mod2/DIO31:24</Value>
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{92D95B80-FFB7-4081-B50F-259868D8C48E}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{92D95B80-FFB7-4081-B50F-259868D8C48E}</Property>
+						</Item>
 					</Item>
-				</Item>
-				<Item Name="Mod3" Type="Folder">
-					<Item Name="0 Rt0 HTS" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+					<Item Name="Mod3" Type="Folder">
+						<Item Name="0 Rt0 HTS" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -947,10 +948,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{7D45D3A2-2C80-4DE5-96DA-11BA41160282}</Property>
-					</Item>
-					<Item Name="1 Rt0 LTS" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{7D45D3A2-2C80-4DE5-96DA-11BA41160282}</Property>
+						</Item>
+						<Item Name="1 Rt0 LTS" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -959,10 +960,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}</Property>
-					</Item>
-					<Item Name="2 Crowbar HTS" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}</Property>
+						</Item>
+						<Item Name="2 Crowbar HTS" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -971,10 +972,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{447A65B6-E6C0-4069-80E4-55005324C894}</Property>
-					</Item>
-					<Item Name="3 Crowbar LTS" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{447A65B6-E6C0-4069-80E4-55005324C894}</Property>
+						</Item>
+						<Item Name="3 Crowbar LTS" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -983,10 +984,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{10E44829-4445-4DCF-904A-BCC7B8BFED4B}</Property>
-					</Item>
-					<Item Name="Mod3/CH4" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{10E44829-4445-4DCF-904A-BCC7B8BFED4B}</Property>
+						</Item>
+						<Item Name="Mod3/CH4" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -995,10 +996,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}</Property>
-					</Item>
-					<Item Name="Mod3/CH5" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}</Property>
+						</Item>
+						<Item Name="Mod3/CH5" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -1007,10 +1008,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{36DB19EA-3141-48BA-B3A3-6B5043CB5803}</Property>
-					</Item>
-					<Item Name="Mod3/CH6" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{36DB19EA-3141-48BA-B3A3-6B5043CB5803}</Property>
+						</Item>
+						<Item Name="Mod3/CH6" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -1019,10 +1020,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}</Property>
-					</Item>
-					<Item Name="Mod3/CH7" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}</Property>
+						</Item>
+						<Item Name="Mod3/CH7" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -1031,10 +1032,10 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{BFA34898-DA12-4A09-87AF-25C3C259F35B}</Property>
-					</Item>
-					<Item Name="Mod3/CH7:0" Type="Elemental IO">
-						<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
+							<Property Name="FPGA.PersistentID" Type="Str">{BFA34898-DA12-4A09-87AF-25C3C259F35B}</Property>
+						</Item>
+						<Item Name="Mod3/CH7:0" Type="Elemental IO">
+							<Property Name="eioAttrBag" Type="Xml"><AttributeSet name="">
    <Attribute name="ArbitrationForOutputData">
    <Value>NeverArbitrate</Value>
    </Attribute>
@@ -1043,11 +1044,127 @@ DirectoryIndex index.htm
    </Attribute>
 </AttributeSet>
 </Property>
-						<Property Name="FPGA.PersistentID" Type="Str">{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}</Property>
+							<Property Name="FPGA.PersistentID" Type="Str">{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}</Property>
+						</Item>
+					</Item>
+					<Item Name="Mod1" Type="RIO C Series Module">
+						<Property Name="crio.Calibration" Type="Str">1</Property>
+						<Property Name="crio.Location" Type="Str">Slot 1</Property>
+						<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+						<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+						<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+						<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+						<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
+						<Property Name="crio.Type" Type="Str">NI 9209</Property>
+						<Property Name="cRIOModule.AI0.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI0.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI0.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI1.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI1.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI1.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI10.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI10.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI10.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI11.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI11.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI11.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI12.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI12.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI12.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI13.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI13.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI13.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI14.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI14.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI14.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI15.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI15.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI15.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI16.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI17.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI18.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI19.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI2.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI2.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI2.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI20.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI21.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI22.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI23.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI24.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI25.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI26.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI27.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI28.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI29.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI3.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI3.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI3.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI30.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI31.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI4.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI4.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI4.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI5.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI5.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI5.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI6.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI6.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI6.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI7.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI7.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI7.Terminal Mode" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI8.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI8.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI8.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI9.DegreeRange" Type="Str">2</Property>
+						<Property Name="cRIOModule.AI9.TCoupleType" Type="Str">0</Property>
+						<Property Name="cRIOModule.AI9.Terminal Mode" Type="Str">0</Property>
+						<Property Name="cRIOModule.Conversion Time" Type="Str">1</Property>
+						<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+						<Property Name="cRIOModule.Enable Open TC Detection" Type="Str">true</Property>
+						<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+						<Property Name="FPGA.PersistentID" Type="Str">{84CB1728-800A-4698-81C8-27B6D4F1A516}</Property>
+					</Item>
+					<Item Name="Mod2" Type="RIO C Series Module">
+						<Property Name="crio.Calibration" Type="Str">1</Property>
+						<Property Name="crio.Location" Type="Str">Slot 2</Property>
+						<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+						<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+						<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+						<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+						<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
+						<Property Name="crio.Type" Type="Str">NI 9403</Property>
+						<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+						<Property Name="cRIOModule.DisableArbitration" Type="Str">false</Property>
+						<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+						<Property Name="cRIOModule.Initial Line Direction" Type="Str">00000000000000000000000000000000</Property>
+						<Property Name="FPGA.PersistentID" Type="Str">{12A2BF3C-728D-450F-8F8E-7C879B0CD733}</Property>
+					</Item>
+					<Item Name="Mod3" Type="RIO C Series Module">
+						<Property Name="crio.Calibration" Type="Str">1</Property>
+						<Property Name="crio.Location" Type="Str">Slot 3</Property>
+						<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
+						<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
+						<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
+						<Property Name="crio.SDInputFilter" Type="Str">128</Property>
+						<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
+						<Property Name="crio.Type" Type="Str">NI 9485</Property>
+						<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
+						<Property Name="cRIOModule.DIO3_0InitialDir" Type="Str">0</Property>
+						<Property Name="cRIOModule.DIO7_4InitialDir" Type="Str">0</Property>
+						<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
+						<Property Name="cRIOModule.NumSyncRegs" Type="Str">11111111</Property>
+						<Property Name="FPGA.PersistentID" Type="Str">{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}</Property>
 					</Item>
 				</Item>
 				<Item Name="Software" Type="Folder">
 					<Item Name="SubVI" Type="Folder">
+						<Item Name="IO card pin out test.vi" Type="VI" URL="../SubVI/IO card pin out test.vi">
+							<Property Name="configString.guid" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}resource=/Sleep;0;ReadMethodType=bool;WriteMethodType=bool{004470F9-D6F5-4717-84FB-408BC9AEFB5B}resource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=bool{03F1BD59-14B0-4559-88D6-32CD36C00B10}resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{03FA0986-D763-48D9-80F1-881595123072}resource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}resource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{10E44829-4445-4DCF-904A-BCC7B8BFED4B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool{12A2BF3C-728D-450F-8F8E-7C879B0CD733}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]{1496056A-3F5E-4679-B876-0444C26E95BE}resource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}resource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}resource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{1569505A-5C21-4C3A-A1DA-890AD4019DB5}resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool{1D42E97C-2F11-4973-9805-A72C0CF31D20}resource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool{20F8C83D-764A-4C39-91DF-3448F99FAE28}resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{297CEA70-BFB6-4907-B969-3FE2E18C81F3}resource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=bool{36DB19EA-3141-48BA-B3A3-6B5043CB5803}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=bool{37370C2B-E7B9-4E11-B06F-AA01002E66CE}resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{39F06F0E-94A5-47B6-A386-181D9CC9DE80}resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{40D382DF-4A5B-48CF-913D-4E1974E2919E}resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{41D61521-A128-48A4-A575-46222FFA7EFC}resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8{447A65B6-E6C0-4069-80E4-55005324C894}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=bool{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}resource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5210560F-6E03-41ED-AD76-9963F14A685F}resource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool{53A2EB1E-98AD-495A-86CB-9ABB2453A4A1}/name=STOP/datatype=0/direction=0/index=0{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}resource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}ArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}resource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{634C2BCB-E9B1-4998-B201-52965F11803B}resource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool{6A558776-4431-47B5-A333-384070112147}resource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=bool{72359F85-4C49-4E93-AE2B-1247057992BF}resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=bool{736B5492-9A50-4334-971A-FBCFE29B6607}resource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool{74308F91-9B69-4E5E-B947-70125926C710}resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7CE765D4-BA59-4320-BC8D-552A007C8BBA}resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7D45D3A2-2C80-4DE5-96DA-11BA41160282}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}resource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{843A881F-7880-49C9-9ECC-2B9023BE6C22}resource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{84CB1728-800A-4698-81C8-27B6D4F1A516}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]{852469A3-4A2D-4DFB-BDB3-727CF2907540}resource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}resource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=bool{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{92D95B80-FFB7-4081-B50F-259868D8C48E}resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}resource=/Chassis Temperature;0;ReadMethodType=i16{A06C0003-0A11-45FC-8FF7-AC45A0698769}resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}resource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}resource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}resource=/Scan Clock;0;ReadMethodType=bool{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=bool{B9DAE8AF-B395-410D-917F-89E1240B8894}resource=/System Reset;0;ReadMethodType=bool;WriteMethodType=bool{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32{BD72C44A-D3DB-4362-B798-80A507B64050}resource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool{BFA34898-DA12-4A09-87AF-25C3C259F35B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=bool{C3F0DF63-7E1F-46C1-8659-DE4412E07174}resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=bool{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=bool{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}resource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool{D979A6F8-B081-4EB3-94DD-C8EB64471166}resource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool{DC4F6711-C01E-4343-9150-9D908B34EB8D}resource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}resource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E089BDCF-2D94-489A-84AD-360C297F1CB2}resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E0B6680B-2F1B-47D1-9E56-8201F18148D9}ResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}resource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool{E37519DE-316C-48FC-B2EE-F31FC816D884}resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E41ADC1E-C532-4695-B156-73BD59ABDDAC}resource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=bool{EB55F332-A1CB-47A4-A71F-C5C80B02E150}resource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F72E546B-7D33-4975-B7A9-8B249F1813C7}resource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{FD255F14-98A6-460A-8BE8-EFEB3A30C215}resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolcRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]</Property>
+							<Property Name="configString.name" Type="Str">0 Reset Rt0 Buttonresource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool0 Rt0 HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool1 Reset RTO Powerresource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool1 Rt0 LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool10 Watchdog Pettingresource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool10resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl11 noneresource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool11resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl12 Switchbox 1 Interlockresource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool13 Switchbox 2 Interlockresource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool14 Protection Logic Power Alarm Powerresource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool15 Close Switchbox 2 Contactorresource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool16 Battery Voltageresource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl16 HTS Crowbar Statusresource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool17 Battery ground resistor Vresource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl17 LTS Crowbar Statusresource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool18 Interlock Pettingresource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool18 Switchbox 1 Contactor Outresource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl19 Battery monitor Alarmresource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool19 Switchbox 2 Contactor Outresource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl2 Crowbar HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool2 Crowbar Unlock Keyresource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool20 Battery Alarm Powerresource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool20 LHe Level 1resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl21LHe Level 2resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl22 Secondary QD Tc Bit 0resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool22resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Protection Logic Power Alarmresource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Secondary QD Tc Bit 1resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar Unlock Powerresource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool4 Quench Loop OK LEDresource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool40 MHz Onboard ClockResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;4resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl5 Crowbar Unlock Safe Current LEDresource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool5resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl6 Ramp to Zero LEDresource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool6resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl7 Crowbar LEDresource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool7resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl8 Ramp to Zero Buttonresource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool8resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl9 Ramp to Zero Button Powerresource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool9resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlChassis Temperatureresource=/Chassis Temperature;0;ReadMethodType=i16cRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]HTS LEMresource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlHTS Shuntresource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlLTS LEMresource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI12resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI13resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI14resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI15resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI24resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI25resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI26resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI27resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI28resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI29resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI30resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI31resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]Mod2/DIO15:8resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO21resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO22resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO23:16resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO23resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO24resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO25resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO26resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO27resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO28resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO29resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO31:0resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32Mod2/DIO31:24resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO7:0resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod2[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]Mod3/CH4ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH5ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH6ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH7:0ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod3/CH7ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=boolMod3[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]Quench Loopresource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlScan Clockresource=/Scan Clock;0;ReadMethodType=boolSleepresource=/Sleep;0;ReadMethodType=bool;WriteMethodType=boolSTOP/name=STOP/datatype=0/direction=0/index=0System Resetresource=/System Reset;0;ReadMethodType=bool;WriteMethodType=boolUSER FPGA LEDArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool</Property>
+							<Property Name="NI.LV.FPGA.InterfaceBitfile" Type="Str">Y:\Winders Shared Folders\Interlock\FPGA Bitfiles\InterlockRIO_FPGATarget_IOcardpinouttest_7R4cNEVeCDA.lvbitx</Property>
+						</Item>
 						<Item Name="IO TTL INPUT.vi" Type="VI" URL="../SubVI/IO TTL INPUT.vi">
 							<Property Name="configString.guid" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}resource=/Sleep;0;ReadMethodType=bool;WriteMethodType=bool{004470F9-D6F5-4717-84FB-408BC9AEFB5B}resource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=bool{03F1BD59-14B0-4559-88D6-32CD36C00B10}resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{03FA0986-D763-48D9-80F1-881595123072}resource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}resource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{10E44829-4445-4DCF-904A-BCC7B8BFED4B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool{12A2BF3C-728D-450F-8F8E-7C879B0CD733}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]{1496056A-3F5E-4679-B876-0444C26E95BE}resource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}resource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}resource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{1569505A-5C21-4C3A-A1DA-890AD4019DB5}resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool{1D42E97C-2F11-4973-9805-A72C0CF31D20}resource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool{20F8C83D-764A-4C39-91DF-3448F99FAE28}resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{297CEA70-BFB6-4907-B969-3FE2E18C81F3}resource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=bool{36DB19EA-3141-48BA-B3A3-6B5043CB5803}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=bool{37370C2B-E7B9-4E11-B06F-AA01002E66CE}resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{39F06F0E-94A5-47B6-A386-181D9CC9DE80}resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{40D382DF-4A5B-48CF-913D-4E1974E2919E}resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{41D61521-A128-48A4-A575-46222FFA7EFC}resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8{447A65B6-E6C0-4069-80E4-55005324C894}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=bool{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}resource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5210560F-6E03-41ED-AD76-9963F14A685F}resource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool{53A2EB1E-98AD-495A-86CB-9ABB2453A4A1}/name=STOP/datatype=0/direction=0/index=0{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}resource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}ArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}resource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{634C2BCB-E9B1-4998-B201-52965F11803B}resource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool{6A558776-4431-47B5-A333-384070112147}resource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=bool{72359F85-4C49-4E93-AE2B-1247057992BF}resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=bool{736B5492-9A50-4334-971A-FBCFE29B6607}resource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool{74308F91-9B69-4E5E-B947-70125926C710}resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7CE765D4-BA59-4320-BC8D-552A007C8BBA}resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7D45D3A2-2C80-4DE5-96DA-11BA41160282}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}resource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{843A881F-7880-49C9-9ECC-2B9023BE6C22}resource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{84CB1728-800A-4698-81C8-27B6D4F1A516}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]{852469A3-4A2D-4DFB-BDB3-727CF2907540}resource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}resource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=bool{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{92D95B80-FFB7-4081-B50F-259868D8C48E}resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}resource=/Chassis Temperature;0;ReadMethodType=i16{A06C0003-0A11-45FC-8FF7-AC45A0698769}resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}resource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}resource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}resource=/Scan Clock;0;ReadMethodType=bool{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=bool{B9DAE8AF-B395-410D-917F-89E1240B8894}resource=/System Reset;0;ReadMethodType=bool;WriteMethodType=bool{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32{BD72C44A-D3DB-4362-B798-80A507B64050}resource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool{BFA34898-DA12-4A09-87AF-25C3C259F35B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=bool{C3F0DF63-7E1F-46C1-8659-DE4412E07174}resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=bool{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=bool{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}resource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool{D979A6F8-B081-4EB3-94DD-C8EB64471166}resource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool{DC4F6711-C01E-4343-9150-9D908B34EB8D}resource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}resource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E089BDCF-2D94-489A-84AD-360C297F1CB2}resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E0B6680B-2F1B-47D1-9E56-8201F18148D9}ResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}resource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool{E37519DE-316C-48FC-B2EE-F31FC816D884}resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E41ADC1E-C532-4695-B156-73BD59ABDDAC}resource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=bool{EB55F332-A1CB-47A4-A71F-C5C80B02E150}resource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F72E546B-7D33-4975-B7A9-8B249F1813C7}resource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{FD255F14-98A6-460A-8BE8-EFEB3A30C215}resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolcRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]</Property>
 							<Property Name="configString.name" Type="Str">0 Reset Rt0 Buttonresource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool0 Rt0 HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool1 Reset RTO Powerresource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool1 Rt0 LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool10 Watchdog Pettingresource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool10resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl11 noneresource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool11resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl12 Switchbox 1 Interlockresource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool13 Switchbox 2 Interlockresource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool14 Protection Logic Power Alarm Powerresource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool15 Close Switchbox 2 Contactorresource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool16 Battery Voltageresource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl16 HTS Crowbar Statusresource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool17 Battery ground resistor Vresource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl17 LTS Crowbar Statusresource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool18 Interlock Pettingresource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool18 Switchbox 1 Contactor Outresource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl19 Battery monitor Alarmresource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool19 Switchbox 2 Contactor Outresource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl2 Crowbar HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool2 Crowbar Unlock Keyresource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool20 Battery Alarm Powerresource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool20 LHe Level 1resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl21LHe Level 2resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl22 Secondary QD Tc Bit 0resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool22resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Protection Logic Power Alarmresource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Secondary QD Tc Bit 1resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar Unlock Powerresource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool4 Quench Loop OK LEDresource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool40 MHz Onboard ClockResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;4resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl5 Crowbar Unlock Safe Current LEDresource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool5resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl6 Ramp to Zero LEDresource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool6resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl7 Crowbar LEDresource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool7resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl8 Ramp to Zero Buttonresource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool8resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl9 Ramp to Zero Button Powerresource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool9resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlChassis Temperatureresource=/Chassis Temperature;0;ReadMethodType=i16cRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]HTS LEMresource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlHTS Shuntresource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlLTS LEMresource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI12resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI13resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI14resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI15resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI24resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI25resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI26resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI27resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI28resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI29resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI30resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI31resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]Mod2/DIO15:8resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO21resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO22resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO23:16resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO23resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO24resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO25resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO26resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO27resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO28resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO29resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO31:0resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32Mod2/DIO31:24resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO7:0resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod2[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]Mod3/CH4ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH5ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH6ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH7:0ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod3/CH7ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=boolMod3[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]Quench Loopresource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlScan Clockresource=/Scan Clock;0;ReadMethodType=boolSleepresource=/Sleep;0;ReadMethodType=bool;WriteMethodType=boolSTOP/name=STOP/datatype=0/direction=0/index=0System Resetresource=/System Reset;0;ReadMethodType=bool;WriteMethodType=boolUSER FPGA LEDArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool</Property>
@@ -1073,11 +1190,6 @@ DirectoryIndex index.htm
 							<Property Name="configString.guid" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}resource=/Sleep;0;ReadMethodType=bool;WriteMethodType=bool{004470F9-D6F5-4717-84FB-408BC9AEFB5B}resource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=bool{03F1BD59-14B0-4559-88D6-32CD36C00B10}resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{03FA0986-D763-48D9-80F1-881595123072}resource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}resource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{10E44829-4445-4DCF-904A-BCC7B8BFED4B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool{12A2BF3C-728D-450F-8F8E-7C879B0CD733}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]{1496056A-3F5E-4679-B876-0444C26E95BE}resource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}resource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}resource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{1569505A-5C21-4C3A-A1DA-890AD4019DB5}resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool{1D42E97C-2F11-4973-9805-A72C0CF31D20}resource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool{20F8C83D-764A-4C39-91DF-3448F99FAE28}resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{297CEA70-BFB6-4907-B969-3FE2E18C81F3}resource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=bool{36DB19EA-3141-48BA-B3A3-6B5043CB5803}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=bool{37370C2B-E7B9-4E11-B06F-AA01002E66CE}resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{39F06F0E-94A5-47B6-A386-181D9CC9DE80}resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{40D382DF-4A5B-48CF-913D-4E1974E2919E}resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{41D61521-A128-48A4-A575-46222FFA7EFC}resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8{447A65B6-E6C0-4069-80E4-55005324C894}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=bool{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}resource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5210560F-6E03-41ED-AD76-9963F14A685F}resource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool{53A2EB1E-98AD-495A-86CB-9ABB2453A4A1}/name=STOP/datatype=0/direction=0/index=0{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}resource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}ArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}resource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{634C2BCB-E9B1-4998-B201-52965F11803B}resource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool{6A558776-4431-47B5-A333-384070112147}resource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=bool{72359F85-4C49-4E93-AE2B-1247057992BF}resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=bool{736B5492-9A50-4334-971A-FBCFE29B6607}resource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool{74308F91-9B69-4E5E-B947-70125926C710}resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7CE765D4-BA59-4320-BC8D-552A007C8BBA}resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7D45D3A2-2C80-4DE5-96DA-11BA41160282}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}resource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{843A881F-7880-49C9-9ECC-2B9023BE6C22}resource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{84CB1728-800A-4698-81C8-27B6D4F1A516}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]{852469A3-4A2D-4DFB-BDB3-727CF2907540}resource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}resource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=bool{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{92D95B80-FFB7-4081-B50F-259868D8C48E}resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}resource=/Chassis Temperature;0;ReadMethodType=i16{A06C0003-0A11-45FC-8FF7-AC45A0698769}resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}resource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}resource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}resource=/Scan Clock;0;ReadMethodType=bool{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=bool{B9DAE8AF-B395-410D-917F-89E1240B8894}resource=/System Reset;0;ReadMethodType=bool;WriteMethodType=bool{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32{BD72C44A-D3DB-4362-B798-80A507B64050}resource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool{BFA34898-DA12-4A09-87AF-25C3C259F35B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=bool{C3F0DF63-7E1F-46C1-8659-DE4412E07174}resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=bool{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=bool{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}resource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool{D979A6F8-B081-4EB3-94DD-C8EB64471166}resource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool{DC4F6711-C01E-4343-9150-9D908B34EB8D}resource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}resource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E089BDCF-2D94-489A-84AD-360C297F1CB2}resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E0B6680B-2F1B-47D1-9E56-8201F18148D9}ResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}resource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool{E37519DE-316C-48FC-B2EE-F31FC816D884}resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E41ADC1E-C532-4695-B156-73BD59ABDDAC}resource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=bool{EB55F332-A1CB-47A4-A71F-C5C80B02E150}resource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F72E546B-7D33-4975-B7A9-8B249F1813C7}resource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{FD255F14-98A6-460A-8BE8-EFEB3A30C215}resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolcRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]</Property>
 							<Property Name="configString.name" Type="Str">0 Reset Rt0 Buttonresource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool0 Rt0 HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool1 Reset RTO Powerresource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool1 Rt0 LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool10 Watchdog Pettingresource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool10resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl11 noneresource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool11resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl12 Switchbox 1 Interlockresource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool13 Switchbox 2 Interlockresource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool14 Protection Logic Power Alarm Powerresource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool15 Close Switchbox 2 Contactorresource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool16 Battery Voltageresource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl16 HTS Crowbar Statusresource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool17 Battery ground resistor Vresource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl17 LTS Crowbar Statusresource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool18 Interlock Pettingresource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool18 Switchbox 1 Contactor Outresource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl19 Battery monitor Alarmresource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool19 Switchbox 2 Contactor Outresource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl2 Crowbar HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool2 Crowbar Unlock Keyresource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool20 Battery Alarm Powerresource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool20 LHe Level 1resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl21LHe Level 2resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl22 Secondary QD Tc Bit 0resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool22resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Protection Logic Power Alarmresource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Secondary QD Tc Bit 1resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar Unlock Powerresource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool4 Quench Loop OK LEDresource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool40 MHz Onboard ClockResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;4resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl5 Crowbar Unlock Safe Current LEDresource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool5resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl6 Ramp to Zero LEDresource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool6resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl7 Crowbar LEDresource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool7resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl8 Ramp to Zero Buttonresource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool8resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl9 Ramp to Zero Button Powerresource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool9resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlChassis Temperatureresource=/Chassis Temperature;0;ReadMethodType=i16cRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]HTS LEMresource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlHTS Shuntresource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlLTS LEMresource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI12resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI13resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI14resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI15resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI24resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI25resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI26resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI27resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI28resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI29resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI30resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI31resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]Mod2/DIO15:8resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO21resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO22resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO23:16resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO23resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO24resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO25resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO26resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO27resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO28resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO29resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO31:0resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32Mod2/DIO31:24resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO7:0resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod2[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]Mod3/CH4ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH5ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH6ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH7:0ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod3/CH7ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=boolMod3[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]Quench Loopresource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlScan Clockresource=/Scan Clock;0;ReadMethodType=boolSleepresource=/Sleep;0;ReadMethodType=bool;WriteMethodType=boolSTOP/name=STOP/datatype=0/direction=0/index=0System Resetresource=/System Reset;0;ReadMethodType=bool;WriteMethodType=boolUSER FPGA LEDArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool</Property>
 						</Item>
-						<Item Name="IO card pin out test.vi" Type="VI" URL="../SubVI/IO card pin out test.vi">
-							<Property Name="configString.guid" Type="Str">{00090119-334F-4C33-A1A0-ED083EFFE624}resource=/Sleep;0;ReadMethodType=bool;WriteMethodType=bool{004470F9-D6F5-4717-84FB-408BC9AEFB5B}resource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool{02433B25-294C-4CB3-9E29-CCC66D1FB1A2}resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=bool{03F1BD59-14B0-4559-88D6-32CD36C00B10}resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{03FA0986-D763-48D9-80F1-881595123072}resource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool{048F69D1-8FB4-4F8F-88E2-7AC3EB3A9F52}resource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{10E44829-4445-4DCF-904A-BCC7B8BFED4B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool{12A2BF3C-728D-450F-8F8E-7C879B0CD733}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]{1496056A-3F5E-4679-B876-0444C26E95BE}resource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool{14F4D85E-5F01-45DF-898F-A9D0940FA9DA}resource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool{15123ADB-0EA6-4DB1-98B5-27F173C98BE4}resource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{1569505A-5C21-4C3A-A1DA-890AD4019DB5}resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool{1D42E97C-2F11-4973-9805-A72C0CF31D20}resource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool{20F8C83D-764A-4C39-91DF-3448F99FAE28}resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{297CEA70-BFB6-4907-B969-3FE2E18C81F3}resource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2B34ABA2-C41E-4381-A0DA-6FB3482E597A}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8{2D25A26F-48E2-4F47-A2EB-F7641C88C29C}resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{2E4A6EF4-F6FE-4BF0-8AF8-9BE7069E5252}resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{36AB8B76-FF1F-4E9E-B342-0DE4212F9404}resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=bool{36DB19EA-3141-48BA-B3A3-6B5043CB5803}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=bool{37370C2B-E7B9-4E11-B06F-AA01002E66CE}resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{39F06F0E-94A5-47B6-A386-181D9CC9DE80}resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{3EF46E95-354C-458E-BBB9-8F82EE1C7CF7}resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{40D382DF-4A5B-48CF-913D-4E1974E2919E}resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{41D61521-A128-48A4-A575-46222FFA7EFC}resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8{447A65B6-E6C0-4069-80E4-55005324C894}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool{44BFA7BD-F303-4D2E-9447-2A3686B9ECA5}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=bool{49E2D046-9EEF-455F-AF98-1CE64EF4A9E2}resource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool{4A21B265-3CFA-4C92-AB55-A797BF1EBC8B}resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5210560F-6E03-41ED-AD76-9963F14A685F}resource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool{53A2EB1E-98AD-495A-86CB-9ABB2453A4A1}/name=STOP/datatype=0/direction=0/index=0{5AA11CAB-E8FA-4638-81C6-09CF4EAB9060}resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{5ACA3436-87ED-4B4F-BBDA-867105CA1EE3}resource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool{5CF61802-8DD8-4FAF-965D-7C9F84D926B1}ArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool{5D468AEE-EB2E-4B58-8A8E-B96E07B23B78}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool{61EA1AD6-F30D-4DFE-893C-4AFE7DA28B95}resource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{634C2BCB-E9B1-4998-B201-52965F11803B}resource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool{6A558776-4431-47B5-A333-384070112147}resource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool{6D7F7481-0C52-4BE4-B26A-662FFF7F23B8}resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=bool{72359F85-4C49-4E93-AE2B-1247057992BF}resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=bool{736B5492-9A50-4334-971A-FBCFE29B6607}resource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool{74308F91-9B69-4E5E-B947-70125926C710}resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8{776C69F6-B728-4FA9-9448-11EBEA7E3BAC}resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7B93837B-6D21-4C90-A8B3-4D844DAA2CE9}resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7CE765D4-BA59-4320-BC8D-552A007C8BBA}resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{7D45D3A2-2C80-4DE5-96DA-11BA41160282}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool{802AE47C-0BF9-4B02-9047-BBD67F4B49A2}resource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool{81147CCD-F9F6-4F8C-8B9F-93DFA5965883}resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{843A881F-7880-49C9-9ECC-2B9023BE6C22}resource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{84CB1728-800A-4698-81C8-27B6D4F1A516}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]{852469A3-4A2D-4DFB-BDB3-727CF2907540}resource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool{8E79CE8B-63E9-4EFD-972E-F6C95852A1B5}resource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{8EF8D78E-C1EA-46E0-9ACF-30A8792FC8B2}resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=bool{8FB3AF82-9AD1-439B-AFFB-5409530B0BE7}resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{92D95B80-FFB7-4081-B50F-259868D8C48E}resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8{95DCBFF5-39B3-4BAD-A8A2-AC5774290CD4}resource=/Chassis Temperature;0;ReadMethodType=i16{A06C0003-0A11-45FC-8FF7-AC45A0698769}resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A0A1D4C0-6E3B-420D-A262-0E0605223BC3}resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{A1434CFC-DC30-4C5E-ABC4-43A07105D50E}resource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool{A56B6BAC-C21C-47C0-976B-BC47B78D7B03}resource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool{AB92DB72-B83D-4E7D-AB4D-C7356D1A040D}resource=/Scan Clock;0;ReadMethodType=bool{ACF977A6-6CD4-4F56-B0CD-4A3725B9668B}resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]{B7F13C6D-1BB9-4660-8B1B-39DDB6781172}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=bool{B9DAE8AF-B395-410D-917F-89E1240B8894}resource=/System Reset;0;ReadMethodType=bool;WriteMethodType=bool{BAFF1F1D-EDD4-4BE0-9F37-9AE2676C1FEA}resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{BB0E8C89-16D7-4A1F-8A79-E0915E9E12C1}resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8{BC8F3A9E-A35A-4B55-A1F1-F0332C4EE38C}resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32{BD72C44A-D3DB-4362-B798-80A507B64050}resource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool{BFA34898-DA12-4A09-87AF-25C3C259F35B}ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=bool{C3F0DF63-7E1F-46C1-8659-DE4412E07174}resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=bool{C55B8E5F-DCAF-491A-ADED-48FBFD4AFB1D}resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=bool{CAD4CBCE-2E0D-447A-BB0B-A17A1542B5D2}resource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool{D979A6F8-B081-4EB3-94DD-C8EB64471166}resource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool{DC4F6711-C01E-4343-9150-9D908B34EB8D}resource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{DE95048A-AF9E-4C7C-BC15-34C4171C5BFE}resource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E089BDCF-2D94-489A-84AD-360C297F1CB2}resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E0B6680B-2F1B-47D1-9E56-8201F18148D9}ResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;{E1A9A786-1D98-4CD3-8BBC-7C3620E62BA1}resource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool{E37519DE-316C-48FC-B2EE-F31FC816D884}resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{E41ADC1E-C532-4695-B156-73BD59ABDDAC}resource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool{E58D2D9A-BFA5-4835-B3E1-DFB8C1AD01CF}resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=bool{EB55F332-A1CB-47A4-A71F-C5C80B02E150}resource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool{F20B7677-24DC-45D5-9405-7E87BF0D7F8E}resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F72E546B-7D33-4975-B7A9-8B249F1813C7}resource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{F93C241A-5CE3-44C4-9F6C-3CFA96F716E0}resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool{F94AD5FC-6DE9-442F-A9DF-B814E5F0F81F}resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl{FD255F14-98A6-460A-8BE8-EFEB3A30C215}resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolcRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]</Property>
-							<Property Name="configString.name" Type="Str">0 Reset Rt0 Buttonresource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool0 Rt0 HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool1 Reset RTO Powerresource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool1 Rt0 LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool10 Watchdog Pettingresource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool10resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl11 noneresource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool11resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl12 Switchbox 1 Interlockresource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool13 Switchbox 2 Interlockresource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool14 Protection Logic Power Alarm Powerresource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool15 Close Switchbox 2 Contactorresource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool16 Battery Voltageresource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl16 HTS Crowbar Statusresource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool17 Battery ground resistor Vresource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl17 LTS Crowbar Statusresource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool18 Interlock Pettingresource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool18 Switchbox 1 Contactor Outresource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl19 Battery monitor Alarmresource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool19 Switchbox 2 Contactor Outresource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl2 Crowbar HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool2 Crowbar Unlock Keyresource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool20 Battery Alarm Powerresource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool20 LHe Level 1resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl21LHe Level 2resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl22 Secondary QD Tc Bit 0resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool22resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Protection Logic Power Alarmresource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Secondary QD Tc Bit 1resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar Unlock Powerresource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool4 Quench Loop OK LEDresource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool40 MHz Onboard ClockResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;4resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl5 Crowbar Unlock Safe Current LEDresource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool5resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl6 Ramp to Zero LEDresource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool6resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl7 Crowbar LEDresource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool7resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl8 Ramp to Zero Buttonresource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool8resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl9 Ramp to Zero Button Powerresource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool9resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlChassis Temperatureresource=/Chassis Temperature;0;ReadMethodType=i16cRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]HTS LEMresource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlHTS Shuntresource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlLTS LEMresource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI12resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI13resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI14resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI15resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI24resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI25resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI26resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI27resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI28resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI29resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI30resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI31resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]Mod2/DIO15:8resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO21resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO22resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO23:16resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO23resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO24resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO25resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO26resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO27resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO28resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO29resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO31:0resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32Mod2/DIO31:24resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO7:0resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod2[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]Mod3/CH4ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH5ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH6ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH7:0ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod3/CH7ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=boolMod3[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]Quench Loopresource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlScan Clockresource=/Scan Clock;0;ReadMethodType=boolSleepresource=/Sleep;0;ReadMethodType=bool;WriteMethodType=boolSTOP/name=STOP/datatype=0/direction=0/index=0System Resetresource=/System Reset;0;ReadMethodType=bool;WriteMethodType=boolUSER FPGA LEDArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool</Property>
-							<Property Name="NI.LV.FPGA.InterfaceBitfile" Type="Str">Y:\Winders Shared Folders\Interlock\FPGA Bitfiles\InterlockRIO_FPGATarget_IOcardpinouttest_7R4cNEVeCDA.lvbitx</Property>
-						</Item>
 					</Item>
 					<Item Name="Interlock_FPGA.vi" Type="VI" URL="../Interlock_FPGA.vi">
 						<Property Name="BuildSpec" Type="Str">{692B09E9-A92E-4658-B077-B15511D8F21A}</Property>
@@ -1090,116 +1202,6 @@ DirectoryIndex index.htm
 						<Property Name="configString.name" Type="Str">0 Reset Rt0 Buttonresource=/crio_Mod2/DIO0;0;ReadMethodType=bool;WriteMethodType=bool0 Rt0 HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH0;0;ReadMethodType=bool;WriteMethodType=bool1 Reset RTO Powerresource=/crio_Mod2/DIO1;0;ReadMethodType=bool;WriteMethodType=bool1 Rt0 LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH1;0;ReadMethodType=bool;WriteMethodType=bool10 Watchdog Pettingresource=/crio_Mod2/DIO10;0;ReadMethodType=bool;WriteMethodType=bool10resource=/crio_Mod1/AI10;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl11 noneresource=/crio_Mod2/DIO11;0;ReadMethodType=bool;WriteMethodType=bool11resource=/crio_Mod1/AI11;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl12 Switchbox 1 Interlockresource=/crio_Mod2/DIO12;0;ReadMethodType=bool;WriteMethodType=bool13 Switchbox 2 Interlockresource=/crio_Mod2/DIO13;0;ReadMethodType=bool;WriteMethodType=bool14 Protection Logic Power Alarm Powerresource=/crio_Mod2/DIO14;0;ReadMethodType=bool;WriteMethodType=bool15 Close Switchbox 2 Contactorresource=/crio_Mod2/DIO15;0;ReadMethodType=bool;WriteMethodType=bool16 Battery Voltageresource=/crio_Mod1/AI16;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl16 HTS Crowbar Statusresource=/crio_Mod2/DIO16;0;ReadMethodType=bool;WriteMethodType=bool17 Battery ground resistor Vresource=/crio_Mod1/AI17;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl17 LTS Crowbar Statusresource=/crio_Mod2/DIO17;0;ReadMethodType=bool;WriteMethodType=bool18 Interlock Pettingresource=/crio_Mod2/DIO18;0;ReadMethodType=bool;WriteMethodType=bool18 Switchbox 1 Contactor Outresource=/crio_Mod1/AI18;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl19 Battery monitor Alarmresource=/crio_Mod2/DIO19;0;ReadMethodType=bool;WriteMethodType=bool19 Switchbox 2 Contactor Outresource=/crio_Mod1/AI19;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl2 Crowbar HTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH2;0;ReadMethodType=bool;WriteMethodType=bool2 Crowbar Unlock Keyresource=/crio_Mod2/DIO2;0;ReadMethodType=bool;WriteMethodType=bool20 Battery Alarm Powerresource=/crio_Mod2/DIO20;0;ReadMethodType=bool;WriteMethodType=bool20 LHe Level 1resource=/crio_Mod1/AI20;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl21LHe Level 2resource=/crio_Mod1/AI21;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl22 Secondary QD Tc Bit 0resource=/crio_Mod2/DIO30;0;ReadMethodType=bool;WriteMethodType=bool22resource=/crio_Mod1/AI22;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Protection Logic Power Alarmresource=/crio_Mod1/AI23;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl23 Secondary QD Tc Bit 1resource=/crio_Mod2/DIO31;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar LTSArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH3;0;ReadMethodType=bool;WriteMethodType=bool3 Crowbar Unlock Powerresource=/crio_Mod2/DIO3;0;ReadMethodType=bool;WriteMethodType=bool4 Quench Loop OK LEDresource=/crio_Mod2/DIO4;0;ReadMethodType=bool;WriteMethodType=bool40 MHz Onboard ClockResourceName=40 MHz Onboard Clock;TopSignalConnect=Clk40;ClockSignalName=Clk40;MinFreq=40000000.000000;MaxFreq=40000000.000000;VariableFreq=0;NomFreq=40000000.000000;PeakPeriodJitter=250.000000;MinDutyCycle=50.000000;MaxDutyCycle=50.000000;Accuracy=100.000000;RunTime=0;SpreadSpectrum=0;GenericDataHash=D41D8CD98F00B204E9800998ECF8427E;4resource=/crio_Mod1/AI4;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl5 Crowbar Unlock Safe Current LEDresource=/crio_Mod2/DIO5;0;ReadMethodType=bool;WriteMethodType=bool5resource=/crio_Mod1/AI5;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl6 Ramp to Zero LEDresource=/crio_Mod2/DIO6;0;ReadMethodType=bool;WriteMethodType=bool6resource=/crio_Mod1/AI6;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl7 Crowbar LEDresource=/crio_Mod2/DIO7;0;ReadMethodType=bool;WriteMethodType=bool7resource=/crio_Mod1/AI7;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl8 Ramp to Zero Buttonresource=/crio_Mod2/DIO8;0;ReadMethodType=bool;WriteMethodType=bool8resource=/crio_Mod1/AI8;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctl9 Ramp to Zero Button Powerresource=/crio_Mod2/DIO9;0;ReadMethodType=bool;WriteMethodType=bool9resource=/crio_Mod1/AI9;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlChassis Temperatureresource=/Chassis Temperature;0;ReadMethodType=i16cRIO-9064/DEBUG,FALSE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQTARGET_TYPEFPGA/[rSeriesConfig.Begin][rSeriesConfig.End]HTS LEMresource=/crio_Mod1/AI0;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlHTS Shuntresource=/crio_Mod1/AI3;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlLTS LEMresource=/crio_Mod1/AI1;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI12resource=/crio_Mod1/AI12;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI13resource=/crio_Mod1/AI13;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI14resource=/crio_Mod1/AI14;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI15resource=/crio_Mod1/AI15;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI24resource=/crio_Mod1/AI24;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI25resource=/crio_Mod1/AI25;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI26resource=/crio_Mod1/AI26;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI27resource=/crio_Mod1/AI27;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI28resource=/crio_Mod1/AI28;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI29resource=/crio_Mod1/AI29;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI30resource=/crio_Mod1/AI30;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1/AI31resource=/crio_Mod1/AI31;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlMod1[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 1,crio.Type=NI 9209,cRIOModule.AI0.DegreeRange=2,cRIOModule.AI0.TCoupleType=0,cRIOModule.AI0.Terminal Mode=2,cRIOModule.AI1.DegreeRange=2,cRIOModule.AI1.TCoupleType=0,cRIOModule.AI1.Terminal Mode=2,cRIOModule.AI10.DegreeRange=2,cRIOModule.AI10.TCoupleType=0,cRIOModule.AI10.Terminal Mode=0,cRIOModule.AI11.DegreeRange=2,cRIOModule.AI11.TCoupleType=0,cRIOModule.AI11.Terminal Mode=0,cRIOModule.AI12.DegreeRange=2,cRIOModule.AI12.TCoupleType=0,cRIOModule.AI12.Terminal Mode=0,cRIOModule.AI13.DegreeRange=2,cRIOModule.AI13.TCoupleType=0,cRIOModule.AI13.Terminal Mode=0,cRIOModule.AI14.DegreeRange=2,cRIOModule.AI14.TCoupleType=0,cRIOModule.AI14.Terminal Mode=0,cRIOModule.AI15.DegreeRange=2,cRIOModule.AI15.TCoupleType=0,cRIOModule.AI15.Terminal Mode=0,cRIOModule.AI16.Terminal Mode=2,cRIOModule.AI17.Terminal Mode=2,cRIOModule.AI18.Terminal Mode=2,cRIOModule.AI19.Terminal Mode=2,cRIOModule.AI2.DegreeRange=2,cRIOModule.AI2.TCoupleType=0,cRIOModule.AI2.Terminal Mode=2,cRIOModule.AI20.Terminal Mode=2,cRIOModule.AI21.Terminal Mode=2,cRIOModule.AI22.Terminal Mode=2,cRIOModule.AI23.Terminal Mode=2,cRIOModule.AI24.Terminal Mode=0,cRIOModule.AI25.Terminal Mode=0,cRIOModule.AI26.Terminal Mode=0,cRIOModule.AI27.Terminal Mode=0,cRIOModule.AI28.Terminal Mode=0,cRIOModule.AI29.Terminal Mode=0,cRIOModule.AI3.DegreeRange=2,cRIOModule.AI3.TCoupleType=0,cRIOModule.AI3.Terminal Mode=2,cRIOModule.AI30.Terminal Mode=0,cRIOModule.AI31.Terminal Mode=0,cRIOModule.AI4.DegreeRange=2,cRIOModule.AI4.TCoupleType=0,cRIOModule.AI4.Terminal Mode=2,cRIOModule.AI5.DegreeRange=2,cRIOModule.AI5.TCoupleType=0,cRIOModule.AI5.Terminal Mode=2,cRIOModule.AI6.DegreeRange=2,cRIOModule.AI6.TCoupleType=0,cRIOModule.AI6.Terminal Mode=2,cRIOModule.AI7.DegreeRange=2,cRIOModule.AI7.TCoupleType=0,cRIOModule.AI7.Terminal Mode=2,cRIOModule.AI8.DegreeRange=2,cRIOModule.AI8.TCoupleType=0,cRIOModule.AI8.Terminal Mode=0,cRIOModule.AI9.DegreeRange=2,cRIOModule.AI9.TCoupleType=0,cRIOModule.AI9.Terminal Mode=0,cRIOModule.Conversion Time=1,cRIOModule.Enable Open TC Detection=true,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.RsiAttributes=[crioConfig.End]Mod2/DIO15:8resource=/crio_Mod2/DIO15:8;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO21resource=/crio_Mod2/DIO21;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO22resource=/crio_Mod2/DIO22;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO23:16resource=/crio_Mod2/DIO23:16;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO23resource=/crio_Mod2/DIO23;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO24resource=/crio_Mod2/DIO24;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO25resource=/crio_Mod2/DIO25;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO26resource=/crio_Mod2/DIO26;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO27resource=/crio_Mod2/DIO27;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO28resource=/crio_Mod2/DIO28;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO29resource=/crio_Mod2/DIO29;0;ReadMethodType=bool;WriteMethodType=boolMod2/DIO31:0resource=/crio_Mod2/DIO31:0;0;ReadMethodType=u32;WriteMethodType=u32Mod2/DIO31:24resource=/crio_Mod2/DIO31:24;0;ReadMethodType=u8;WriteMethodType=u8Mod2/DIO7:0resource=/crio_Mod2/DIO7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod2[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 2,crio.Type=NI 9403,cRIOModule.DisableArbitration=false,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.Initial Line Direction=00000000000000000000000000000000,cRIOModule.RsiAttributes=[crioConfig.End]Mod3/CH4ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH4;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH5ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH5;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH6ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH6;0;ReadMethodType=bool;WriteMethodType=boolMod3/CH7:0ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7:0;0;ReadMethodType=u8;WriteMethodType=u8Mod3/CH7ArbitrationForOutputData=NeverArbitrate;resource=/crio_Mod3/CH7;0;ReadMethodType=bool;WriteMethodType=boolMod3[crioConfig.Begin]crio.Calibration=1,crio.Location=Slot 3,crio.Type=NI 9485,cRIOModule.DIO3_0InitialDir=0,cRIOModule.DIO7_4InitialDir=0,cRIOModule.EnableDECoM=false,cRIOModule.EnableInputFifo=false,cRIOModule.EnableOutputFifo=false,cRIOModule.NumSyncRegs=11111111,cRIOModule.RsiAttributes=[crioConfig.End]Quench Loopresource=/crio_Mod1/AI2;0;ReadMethodType=vi.lib\LabVIEW Targets\FPGA\cRIO\shared\nicrio_FXP_Controls\nicrio_FXP_S_24_5.ctlScan Clockresource=/Scan Clock;0;ReadMethodType=boolSleepresource=/Sleep;0;ReadMethodType=bool;WriteMethodType=boolSTOP/name=STOP/datatype=0/direction=0/index=0System Resetresource=/System Reset;0;ReadMethodType=bool;WriteMethodType=boolUSER FPGA LEDArbitrationForOutputData=NeverArbitrate;NumberOfSyncRegistersForOutputData=1;NumberOfSyncRegistersForReadInProject=Auto;resource=/USER FPGA LED;0;ReadMethodType=bool;WriteMethodType=bool</Property>
 						<Property Name="NI.LV.FPGA.InterfaceBitfile" Type="Str">Z:\MS&amp;T\32T\Reference designs\Quench protection\software\Interlock RIO\FPGA Bitfiles\InterlockRIO_FPGATarget_IOtest_VekHrVLj0Hk.lvbitx</Property>
 					</Item>
-				</Item>
-				<Item Name="Mod1" Type="RIO C Series Module">
-					<Property Name="crio.Calibration" Type="Str">1</Property>
-					<Property Name="crio.Location" Type="Str">Slot 1</Property>
-					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
-					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
-					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
-					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
-					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
-					<Property Name="crio.Type" Type="Str">NI 9209</Property>
-					<Property Name="cRIOModule.AI0.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI0.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI0.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI1.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI1.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI1.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI10.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI10.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI10.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI11.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI11.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI11.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI12.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI12.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI12.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI13.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI13.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI13.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI14.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI14.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI14.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI15.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI15.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI15.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI16.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI17.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI18.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI19.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI2.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI2.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI2.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI20.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI21.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI22.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI23.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI24.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI25.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI26.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI27.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI28.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI29.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI3.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI3.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI3.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI30.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI31.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI4.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI4.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI4.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI5.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI5.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI5.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI6.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI6.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI6.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI7.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI7.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI7.Terminal Mode" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI8.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI8.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI8.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI9.DegreeRange" Type="Str">2</Property>
-					<Property Name="cRIOModule.AI9.TCoupleType" Type="Str">0</Property>
-					<Property Name="cRIOModule.AI9.Terminal Mode" Type="Str">0</Property>
-					<Property Name="cRIOModule.Conversion Time" Type="Str">1</Property>
-					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
-					<Property Name="cRIOModule.Enable Open TC Detection" Type="Str">true</Property>
-					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
-					<Property Name="FPGA.PersistentID" Type="Str">{84CB1728-800A-4698-81C8-27B6D4F1A516}</Property>
-				</Item>
-				<Item Name="Mod2" Type="RIO C Series Module">
-					<Property Name="crio.Calibration" Type="Str">1</Property>
-					<Property Name="crio.Location" Type="Str">Slot 2</Property>
-					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
-					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
-					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
-					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
-					<Property Name="crio.SupportsDynamicRes" Type="Bool">true</Property>
-					<Property Name="crio.Type" Type="Str">NI 9403</Property>
-					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
-					<Property Name="cRIOModule.DisableArbitration" Type="Str">false</Property>
-					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
-					<Property Name="cRIOModule.Initial Line Direction" Type="Str">00000000000000000000000000000000</Property>
-					<Property Name="FPGA.PersistentID" Type="Str">{12A2BF3C-728D-450F-8F8E-7C879B0CD733}</Property>
-				</Item>
-				<Item Name="Mod3" Type="RIO C Series Module">
-					<Property Name="crio.Calibration" Type="Str">1</Property>
-					<Property Name="crio.Location" Type="Str">Slot 3</Property>
-					<Property Name="crio.RequiresValidation" Type="Bool">false</Property>
-					<Property Name="crio.SDcounterSlaveChannelMask" Type="Str">0</Property>
-					<Property Name="crio.SDCounterSlaveMasterSlot" Type="Str">0</Property>
-					<Property Name="crio.SDInputFilter" Type="Str">128</Property>
-					<Property Name="crio.SupportsDynamicRes" Type="Bool">false</Property>
-					<Property Name="crio.Type" Type="Str">NI 9485</Property>
-					<Property Name="cRIOModule.DigitalIOMode" Type="Str">0</Property>
-					<Property Name="cRIOModule.DIO3_0InitialDir" Type="Str">0</Property>
-					<Property Name="cRIOModule.DIO7_4InitialDir" Type="Str">0</Property>
-					<Property Name="cRIOModule.EnableSpecialtyDigital" Type="Str">false</Property>
-					<Property Name="cRIOModule.NumSyncRegs" Type="Str">11111111</Property>
-					<Property Name="FPGA.PersistentID" Type="Str">{B71C3D19-AE98-4A0E-8CC0-0D6B2DEDEA64}</Property>
 				</Item>
 				<Item Name="40 MHz Onboard Clock" Type="FPGA Base Clock">
 					<Property Name="FPGA.PersistentID" Type="Str">{E0B6680B-2F1B-47D1-9E56-8201F18148D9}</Property>
@@ -1229,44 +1231,6 @@ DirectoryIndex index.htm
 					</Item>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
-					<Item Name="IOstuff 10 Hz" Type="{F4C5E96F-7410-48A5-BB87-3559BC9B167F}">
-						<Property Name="AllowEnableRemoval" Type="Bool">false</Property>
-						<Property Name="BuildSpecDecription" Type="Str"></Property>
-						<Property Name="BuildSpecName" Type="Str">IOstuff 10 Hz</Property>
-						<Property Name="Comp.BitfileName" Type="Str">InterlockRIO_FPGATarget_IOstuff10Hz_iw1o22mAFk4.lvbitx</Property>
-						<Property Name="Comp.CustomXilinxParameters" Type="Str"></Property>
-						<Property Name="Comp.MaxFanout" Type="Int">-1</Property>
-						<Property Name="Comp.RandomSeed" Type="Bool">false</Property>
-						<Property Name="Comp.Version.Build" Type="Int">0</Property>
-						<Property Name="Comp.Version.Fix" Type="Int">0</Property>
-						<Property Name="Comp.Version.Major" Type="Int">1</Property>
-						<Property Name="Comp.Version.Minor" Type="Int">0</Property>
-						<Property Name="Comp.VersionAutoIncrement" Type="Bool">false</Property>
-						<Property Name="Comp.Vivado.EnableMultiThreading" Type="Bool">true</Property>
-						<Property Name="Comp.Vivado.OptDirective" Type="Str"></Property>
-						<Property Name="Comp.Vivado.PhysOptDirective" Type="Str"></Property>
-						<Property Name="Comp.Vivado.PlaceDirective" Type="Str"></Property>
-						<Property Name="Comp.Vivado.RouteDirective" Type="Str"></Property>
-						<Property Name="Comp.Vivado.RunPowerOpt" Type="Bool">false</Property>
-						<Property Name="Comp.Vivado.Strategy" Type="Str">Default</Property>
-						<Property Name="Comp.Xilinx.DesignStrategy" Type="Str">balanced</Property>
-						<Property Name="Comp.Xilinx.MapEffort" Type="Str">default(noTiming)</Property>
-						<Property Name="Comp.Xilinx.ParEffort" Type="Str">standard</Property>
-						<Property Name="Comp.Xilinx.SynthEffort" Type="Str">normal</Property>
-						<Property Name="Comp.Xilinx.SynthGoal" Type="Str">speed</Property>
-						<Property Name="Comp.Xilinx.UseRecommended" Type="Bool">true</Property>
-						<Property Name="DefaultBuildSpec" Type="Bool">true</Property>
-						<Property Name="DestinationDirectory" Type="Path">FPGA Bitfiles</Property>
-						<Property Name="NI.LV.FPGA.LastCompiledBitfilePath" Type="Path">/Z/MS&amp;T/32T/Reference designs/Quench protection/software/Interlock RIO/FPGA Bitfiles/InterlockRIO_FPGATarget_IOstuff10Hz_iw1o22mAFk4.lvbitx</Property>
-						<Property Name="NI.LV.FPGA.LastCompiledBitfilePathRelativeToProject" Type="Path">FPGA Bitfiles/InterlockRIO_FPGATarget_IOstuff10Hz_iw1o22mAFk4.lvbitx</Property>
-						<Property Name="ProjectPath" Type="Path">/Z/MS&amp;T/32T/Reference designs/Quench protection/software/Interlock RIO/InterlockRIO.lvproj</Property>
-						<Property Name="RelativePath" Type="Bool">true</Property>
-						<Property Name="RunWhenLoaded" Type="Bool">false</Property>
-						<Property Name="SupportDownload" Type="Bool">true</Property>
-						<Property Name="SupportResourceEstimation" Type="Bool">false</Property>
-						<Property Name="TargetName" Type="Str">FPGA Target</Property>
-						<Property Name="TopLevelVI" Type="Ref">/32TInterlockRIO/Chassis/FPGA Target/Software/SubVI/IOstuff 10 Hz.vi</Property>
-					</Item>
 					<Item Name="Interlock_FPGA" Type="{F4C5E96F-7410-48A5-BB87-3559BC9B167F}">
 						<Property Name="AllowEnableRemoval" Type="Bool">false</Property>
 						<Property Name="BuildSpecDecription" Type="Str"></Property>
@@ -1380,6 +1344,44 @@ DirectoryIndex index.htm
 						<Property Name="SupportResourceEstimation" Type="Bool">false</Property>
 						<Property Name="TargetName" Type="Str">FPGA Target</Property>
 						<Property Name="TopLevelVI" Type="Ref">/32TInterlockRIO/Chassis/FPGA Target/Software/IO test.vi</Property>
+					</Item>
+					<Item Name="IOstuff 10 Hz" Type="{F4C5E96F-7410-48A5-BB87-3559BC9B167F}">
+						<Property Name="AllowEnableRemoval" Type="Bool">false</Property>
+						<Property Name="BuildSpecDecription" Type="Str"></Property>
+						<Property Name="BuildSpecName" Type="Str">IOstuff 10 Hz</Property>
+						<Property Name="Comp.BitfileName" Type="Str">InterlockRIO_FPGATarget_IOstuff10Hz_iw1o22mAFk4.lvbitx</Property>
+						<Property Name="Comp.CustomXilinxParameters" Type="Str"></Property>
+						<Property Name="Comp.MaxFanout" Type="Int">-1</Property>
+						<Property Name="Comp.RandomSeed" Type="Bool">false</Property>
+						<Property Name="Comp.Version.Build" Type="Int">0</Property>
+						<Property Name="Comp.Version.Fix" Type="Int">0</Property>
+						<Property Name="Comp.Version.Major" Type="Int">1</Property>
+						<Property Name="Comp.Version.Minor" Type="Int">0</Property>
+						<Property Name="Comp.VersionAutoIncrement" Type="Bool">false</Property>
+						<Property Name="Comp.Vivado.EnableMultiThreading" Type="Bool">true</Property>
+						<Property Name="Comp.Vivado.OptDirective" Type="Str"></Property>
+						<Property Name="Comp.Vivado.PhysOptDirective" Type="Str"></Property>
+						<Property Name="Comp.Vivado.PlaceDirective" Type="Str"></Property>
+						<Property Name="Comp.Vivado.RouteDirective" Type="Str"></Property>
+						<Property Name="Comp.Vivado.RunPowerOpt" Type="Bool">false</Property>
+						<Property Name="Comp.Vivado.Strategy" Type="Str">Default</Property>
+						<Property Name="Comp.Xilinx.DesignStrategy" Type="Str">balanced</Property>
+						<Property Name="Comp.Xilinx.MapEffort" Type="Str">default(noTiming)</Property>
+						<Property Name="Comp.Xilinx.ParEffort" Type="Str">standard</Property>
+						<Property Name="Comp.Xilinx.SynthEffort" Type="Str">normal</Property>
+						<Property Name="Comp.Xilinx.SynthGoal" Type="Str">speed</Property>
+						<Property Name="Comp.Xilinx.UseRecommended" Type="Bool">true</Property>
+						<Property Name="DefaultBuildSpec" Type="Bool">true</Property>
+						<Property Name="DestinationDirectory" Type="Path">FPGA Bitfiles</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePath" Type="Path">/Z/MS&amp;T/32T/Reference designs/Quench protection/software/Interlock RIO/FPGA Bitfiles/InterlockRIO_FPGATarget_IOstuff10Hz_iw1o22mAFk4.lvbitx</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePathRelativeToProject" Type="Path">FPGA Bitfiles/InterlockRIO_FPGATarget_IOstuff10Hz_iw1o22mAFk4.lvbitx</Property>
+						<Property Name="ProjectPath" Type="Path">/Z/MS&amp;T/32T/Reference designs/Quench protection/software/Interlock RIO/InterlockRIO.lvproj</Property>
+						<Property Name="RelativePath" Type="Bool">true</Property>
+						<Property Name="RunWhenLoaded" Type="Bool">false</Property>
+						<Property Name="SupportDownload" Type="Bool">true</Property>
+						<Property Name="SupportResourceEstimation" Type="Bool">false</Property>
+						<Property Name="TargetName" Type="Str">FPGA Target</Property>
+						<Property Name="TopLevelVI" Type="Ref">/32TInterlockRIO/Chassis/FPGA Target/Software/SubVI/IOstuff 10 Hz.vi</Property>
 					</Item>
 				</Item>
 			</Item>
