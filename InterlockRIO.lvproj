@@ -147,6 +147,7 @@ AddOutputFilter chunkFilter
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
 		<Item Name="RT Software" Type="Folder">
+			<Item Name="Interlock 32T Handler.vi" Type="VI" URL="../SubVI/Interlock 32T Handler.vi"/>
 			<Item Name="Interlock_RT_host.vi" Type="VI" URL="../Interlock_RT_host.vi"/>
 		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
@@ -1055,6 +1056,10 @@ AddOutputFilter chunkFilter
 				<Item Name="LVBoundsTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVBoundsTypeDef.ctl"/>
 				<Item Name="LVNumericRepresentation.ctl" Type="VI" URL="/&lt;vilib&gt;/numeric/LVNumericRepresentation.ctl"/>
 				<Item Name="LVRectTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRectTypeDef.ctl"/>
+				<Item Name="MD5Checksum core.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/MD5Checksum.llb/MD5Checksum core.vi"/>
+				<Item Name="MD5Checksum format message-digest.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/MD5Checksum.llb/MD5Checksum format message-digest.vi"/>
+				<Item Name="MD5Checksum pad.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/MD5Checksum.llb/MD5Checksum pad.vi"/>
+				<Item Name="MD5Checksum string.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/MD5Checksum.llb/MD5Checksum string.vi"/>
 				<Item Name="ni_emb.dll" Type="Document" URL="/&lt;vilib&gt;/ni_emb.dll"/>
 				<Item Name="NI_Real-Time Target Support.lvlib" Type="Library" URL="/&lt;vilib&gt;/NI_Real-Time Target Support.lvlib"/>
 				<Item Name="Not Found Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Not Found Dialog.vi"/>
@@ -1075,6 +1080,9 @@ AddOutputFilter chunkFilter
 				<Item Name="VISA Lock Async.vi" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Lock Async.vi"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
+			<Item Name="Check Password.vi" Type="VI" URL="../SubVI/Check Password.vi"/>
+			<Item Name="Command Reply.vi" Type="VI" URL="../SubVI/Command Reply.vi"/>
+			<Item Name="Download Stored Trip File.vi" Type="VI" URL="../SubVI/Download Stored Trip File.vi"/>
 			<Item Name="Extract Doubles.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Doubles.vi"/>
 			<Item Name="format_configuration_commands.vi" Type="VI" URL="../../SCM_PS_AF/PS Control Actor/format_configuration_commands.vi"/>
 			<Item Name="Get Errors.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 430/Get Errors.vi"/>
@@ -1086,13 +1094,19 @@ AddOutputFilter chunkFilter
 			<Item Name="Interlock 32T FPGA Configure Parameters.ctl" Type="VI" URL="../SubVI/Interlock 32T FPGA Configure Parameters.ctl"/>
 			<Item Name="Interlock 32T FPGA Ref.ctl" Type="VI" URL="../SubVI/Interlock 32T FPGA Ref.ctl"/>
 			<Item Name="Interlock 32T Net Conn Handler.ctl" Type="VI" URL="../SubVI/Interlock 32T Net Conn Handler.ctl"/>
+			<Item Name="Interlock Read Param File and set FPGA.vi" Type="VI" URL="../SubVI/Interlock Read Param File and set FPGA.vi"/>
 			<Item Name="Interlock RT Close File.vi" Type="VI" URL="../SubVI/Interlock RT Close File.vi"/>
+			<Item Name="Interlock RT Command Logging.vi" Type="VI" URL="../SubVI/Interlock RT Command Logging.vi"/>
+			<Item Name="Interlock RT FPGA Status Info.ctl" Type="VI" URL="../SubVI/Interlock RT FPGA Status Info.ctl"/>
+			<Item Name="Interlock RT FPGA Status String.vi" Type="VI" URL="../SubVI/Interlock RT FPGA Status String.vi"/>
+			<Item Name="Interlock RT Get Command and Process.vi" Type="VI" URL="../SubVI/Interlock RT Get Command and Process.vi"/>
 			<Item Name="Interlock RT Globals.vi" Type="VI" URL="../SubVI/Interlock RT Globals.vi"/>
 			<Item Name="Interlock RT Launch New Network Connection.vi" Type="VI" URL="../SubVI/Interlock RT Launch New Network Connection.vi"/>
 			<Item Name="Interlock RT Load All Values and Start FPGA.vi" Type="VI" URL="../SubVI/Interlock RT Load All Values and Start FPGA.vi"/>
 			<Item Name="Interlock RT Open File and Write Header.vi" Type="VI" URL="../SubVI/Interlock RT Open File and Write Header.vi"/>
 			<Item Name="Interlock RT Open Server VI ref.vi" Type="VI" URL="../SubVI/Interlock RT Open Server VI ref.vi"/>
 			<Item Name="Interlock RT Read FPGA Parameters.vi" Type="VI" URL="../SubVI/Interlock RT Read FPGA Parameters.vi"/>
+			<Item Name="Interlock RT Save FPGA Config Parameters to File.vi" Type="VI" URL="../SubVI/Interlock RT Save FPGA Config Parameters to File.vi"/>
 			<Item Name="Interlock RT System Reporting.vi" Type="VI" URL="../SubVI/Interlock RT System Reporting.vi"/>
 			<Item Name="Interlock RT Wait for Network Connections.vi" Type="VI" URL="../SubVI/Interlock RT Wait for Network Connections.vi"/>
 			<Item Name="Interlock RT Write Config Parameters to FPGA.vi" Type="VI" URL="../SubVI/Interlock RT Write Config Parameters to FPGA.vi"/>
@@ -1111,24 +1125,90 @@ AddOutputFilter chunkFilter
 			<Item Name="Read SCM config file.vi" Type="VI" URL="../../PS Driver/Read SCM config file.vi"/>
 			<Item Name="RT System Auth Level.ctl" Type="VI" URL="../SubVI/RT System Auth Level.ctl"/>
 			<Item Name="Set Remote Helium Units.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Model 1700/Set Remote Helium Units.vi"/>
+			<Item Name="TCP Read Length and Value (2D Array Dbl).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (2D Array Dbl).vi"/>
+			<Item Name="TCP Read Length and Value (Array Dbl).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (Array Dbl).vi"/>
+			<Item Name="TCP Read Length and Value (Array I16).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (Array I16).vi"/>
+			<Item Name="TCP Read Length and Value (Array Str).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (Array Str).vi"/>
+			<Item Name="TCP Read Length and Value (Bool).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (Bool).vi"/>
+			<Item Name="TCP Read Length and Value (DateStamp).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (DateStamp).vi"/>
+			<Item Name="TCP Read Length and Value (Double).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (Double).vi"/>
+			<Item Name="TCP Read Length and Value (I16).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (I16).vi"/>
+			<Item Name="TCP Read Length and Value (I32).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (I32).vi"/>
+			<Item Name="TCP Read Length and Value (STR).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (STR).vi"/>
+			<Item Name="TCP Read Length and Value (U16).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (U16).vi"/>
+			<Item Name="TCP Read Length and Value (U32).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (U32).vi"/>
+			<Item Name="TCP Read Length and Value (Variant).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value (Variant).vi"/>
+			<Item Name="TCP Read Length and Value.vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read Length and Value.vi"/>
+			<Item Name="TCP Read String.vi" Type="VI" URL="../SubVI/TCP Functions/TCP Read String.vi"/>
+			<Item Name="TCP Write Length and Data (2D Array DBL).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (2D Array DBL).vi"/>
+			<Item Name="TCP Write Length and Data (Array DBL).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (Array DBL).vi"/>
+			<Item Name="TCP Write Length and Data (Array I16).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (Array I16).vi"/>
+			<Item Name="TCP Write Length and Data (Array Str).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (Array Str).vi"/>
+			<Item Name="TCP Write Length and Data (Bool).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (Bool).vi"/>
+			<Item Name="TCP Write Length and Data (DateStamp).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (DateStamp).vi"/>
+			<Item Name="TCP Write Length and Data (DBL).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (DBL).vi"/>
+			<Item Name="TCP Write Length and Data (I16).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (I16).vi"/>
+			<Item Name="TCP Write Length and Data (I32).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (I32).vi"/>
+			<Item Name="TCP Write Length and Data (STR).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (STR).vi"/>
+			<Item Name="TCP Write Length and Data (U16).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (U16).vi"/>
+			<Item Name="TCP Write Length and Data (U32).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (U32).vi"/>
+			<Item Name="TCP Write Length and Data (Variant).vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data (Variant).vi"/>
+			<Item Name="TCP Write Length and Data.vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data.vi"/>
+			<Item Name="TCP Write String+Term.vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write String+Term.vi"/>
+			<Item Name="Update Last Comm Time.vi" Type="VI" URL="../SubVI/Update Last Comm Time.vi"/>
 			<Item Name="VISA Command.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Common VIs/VISA Command.vi"/>
 			<Item Name="VISA Query.vi" Type="VI" URL="../../AMIDrivers/LabVIEW Drivers/Common VIs/VISA Query.vi"/>
 			<Item Name="VISA Write with Terminator.vi" Type="VI" URL="../../NML_Data_Acquisition/VISA stuff/VISA Write with Terminator.vi"/>
 			<Item Name="Wait+.vi" Type="VI" URL="../SubVI/Wait+.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
-			<Item Name="My Real-Time Application" Type="{69A947D5-514E-4E75-818E-69657C0547D8}">
+			<Item Name="32T Handler" Type="Source Distribution">
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
+				<Property Name="Bld_buildCacheID" Type="Str">{2E0886F4-1306-4DB6-88A3-7C7E8FC7FB4B}</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">32T Handler</Property>
+				<Property Name="Bld_excludedDirectory[0]" Type="Path">vi.lib</Property>
+				<Property Name="Bld_excludedDirectory[0].pathType" Type="Str">relativeToAppDir</Property>
+				<Property Name="Bld_excludedDirectory[1]" Type="Path">resource/objmgr</Property>
+				<Property Name="Bld_excludedDirectory[1].pathType" Type="Str">relativeToAppDir</Property>
+				<Property Name="Bld_excludedDirectory[2]" Type="Path">/C/ProgramData/National Instruments/InstCache/19.0</Property>
+				<Property Name="Bld_excludedDirectory[3]" Type="Path">/C/Users/bgreen/Documents/LabVIEW Data/2019(32-bit)/ExtraVILib</Property>
+				<Property Name="Bld_excludedDirectoryCount" Type="Int">4</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/NI_AB_TARGETNAME/32T Handler</Property>
+				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
+				<Property Name="Bld_previewCacheID" Type="Str">{A958CAFC-1A3B-4D63-9459-1FF770437BD4}</Property>
+				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
+				<Property Name="Bld_version.major" Type="Int">1</Property>
+				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
+				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
+				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
+				<Property Name="Destination[1].destName" Type="Str">Support Directory</Property>
+				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
+				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
+				<Property Name="DestinationCount" Type="Int">2</Property>
+				<Property Name="Source[0].itemID" Type="Str">{ED6DDDB3-71A8-45EA-968A-0E718FC57D71}</Property>
+				<Property Name="Source[0].type" Type="Str">Container</Property>
+				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[1].itemID" Type="Ref">/32TInterlockRIO/RT Software/Interlock 32T Handler.vi</Property>
+				<Property Name="Source[1].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="Source[1].type" Type="Str">VI</Property>
+				<Property Name="Source[2].Container.applyProperties" Type="Bool">true</Property>
+				<Property Name="Source[2].Container.depDestIndex" Type="Int">0</Property>
+				<Property Name="Source[2].itemID" Type="Ref">/32TInterlockRIO/RT Software</Property>
+				<Property Name="Source[2].type" Type="Str">Container</Property>
+				<Property Name="SourceCount" Type="Int">3</Property>
+			</Item>
+			<Item Name="32T Interlock System" Type="{69A947D5-514E-4E75-818E-69657C0547D8}">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
 				<Property Name="App_INI_aliasGUID" Type="Str">{8D244923-DDB2-4052-9B59-BD28E30C9DDC}</Property>
 				<Property Name="App_INI_GUID" Type="Str">{BC96EA77-CF7B-48B0-8C69-283073B0B019}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
 				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{496BC36D-0C20-42A5-B249-2E363DA7744B}</Property>
-				<Property Name="Bld_buildSpecName" Type="Str">My Real-Time Application</Property>
+				<Property Name="Bld_buildSpecName" Type="Str">32T Interlock System</Property>
 				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
-				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/NI_AB_TARGETNAME/My Real-Time Application</Property>
+				<Property Name="Bld_localDestDir" Type="Path">../builds/NI_AB_PROJECTNAME/NI_AB_TARGETNAME/32T Interlock System</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{362245B4-CFCE-4578-9ADC-CF933980DA4C}</Property>
@@ -1144,17 +1224,17 @@ AddOutputFilter chunkFilter
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{8FB3737C-AF4F-4AE8-BAC1-76704A1157FF}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{ED6DDDB3-71A8-45EA-968A-0E718FC57D71}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/32TInterlockRIO/RT Software/Interlock_RT_host.vi</Property>
 				<Property Name="Source[1].sourceInclusion" Type="Str">TopLevel</Property>
 				<Property Name="Source[1].type" Type="Str">VI</Property>
 				<Property Name="SourceCount" Type="Int">2</Property>
-				<Property Name="TgtF_fileDescription" Type="Str">My Real-Time Application</Property>
-				<Property Name="TgtF_internalName" Type="Str">My Real-Time Application</Property>
+				<Property Name="TgtF_fileDescription" Type="Str">32T Interlock System</Property>
+				<Property Name="TgtF_internalName" Type="Str">32T Interlock System</Property>
 				<Property Name="TgtF_legalCopyright" Type="Str">Copyright © 2017 </Property>
-				<Property Name="TgtF_productName" Type="Str">My Real-Time Application</Property>
+				<Property Name="TgtF_productName" Type="Str">32T Interlock System</Property>
 				<Property Name="TgtF_targetfileGUID" Type="Str">{B96BEA44-447C-43D3-8AC7-3FCC769EBE66}</Property>
 				<Property Name="TgtF_targetfileName" Type="Str">startup.rtexe</Property>
 			</Item>
