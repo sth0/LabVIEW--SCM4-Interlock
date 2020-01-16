@@ -239,7 +239,6 @@ AddOutputFilter chunkFilter
 				<Property Name="NI.LV.FPGA.CompileConfigString" Type="Str">cRIO-9064/Clk40/falsefalseDEBUGFALSEFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQSIMULATE_PDQ_PETFALSESIMULATE_PS_CROWBARFALSETARGET_TYPEFPGA</Property>
 				<Property Name="NI.LV.FPGA.Version" Type="Int">6</Property>
 				<Property Name="NI.SortType" Type="Int">3</Property>
-				<Property Name="niFpga_TopLevelVIID" Type="Path">/C/Users/bgreen/Software/Interlock/Interlock_FPGA.vi</Property>
 				<Property Name="Resource Name" Type="Str">RIO0</Property>
 				<Property Name="Target Class" Type="Str">cRIO-9064</Property>
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
