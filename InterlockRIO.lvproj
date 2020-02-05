@@ -225,7 +225,6 @@ DirectoryIndex index.htm
 				<Property Name="NI.LV.FPGA.CompileConfigString" Type="Str">cRIO-9064/DEBUG,False;/Clk40/falsefalseDEBUGFALSEFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQSIMULATE_PDQ_PETFALSESIMULATE_PS_CROWBARFALSETARGET_TYPEFPGA</Property>
 				<Property Name="NI.LV.FPGA.Version" Type="Int">6</Property>
 				<Property Name="NI.SortType" Type="Int">3</Property>
-				<Property Name="niFpga_TopLevelVIID" Type="Path">/Y/Winders Shared Folders/Interlock/Interlock_FPGA.vi</Property>
 				<Property Name="Resource Name" Type="Str">RIO0</Property>
 				<Property Name="Target Class" Type="Str">cRIO-9064</Property>
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
@@ -888,6 +887,7 @@ DirectoryIndex index.htm
 						<Item Name="subFile Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/express/express input/FileDialogBlock.llb/subFile Dialog.vi"/>
 						<Item Name="ex_CorrectErrorChain.vi" Type="VI" URL="/&lt;vilib&gt;/express/express shared/ex_CorrectErrorChain.vi"/>
 					</Item>
+					<Item Name="Get System Name.vi" Type="VI" URL="../SCM_PS_AF/NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
 					<Item Name="IOstuff 10 Hz" Type="{F4C5E96F-7410-48A5-BB87-3559BC9B167F}">
@@ -1048,6 +1048,7 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
+		<Item Name="format_parameterless_configuration_commands.vi" Type="VI" URL="../SCM_PS_AF/PS Control Actor/format_parameterless_configuration_commands.vi"/>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../SCM_PS_AF/PS Driver/PS Driver.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
@@ -1173,7 +1174,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{A958CAFC-1A3B-4D63-9459-1FF770437BD4}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">29</Property>
+				<Property Name="Bld_version.build" Type="Int">30</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
