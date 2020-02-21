@@ -924,8 +924,6 @@ DirectoryIndex index.htm
 						<Item Name="subFile Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/express/express input/FileDialogBlock.llb/subFile Dialog.vi"/>
 						<Item Name="ex_CorrectErrorChain.vi" Type="VI" URL="/&lt;vilib&gt;/express/express shared/ex_CorrectErrorChain.vi"/>
 					</Item>
-					<Item Name="Get System Name.vi" Type="VI" URL="../SCM_PS_AF/NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
-					<Item Name="FPGA Current Mismatch.vi" Type="VI" URL="../SubVI/FPGA Current Mismatch.vi"/>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
 					<Item Name="IOstuff 10 Hz" Type="{F4C5E96F-7410-48A5-BB87-3559BC9B167F}">
@@ -1138,6 +1136,7 @@ DirectoryIndex index.htm
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="8.6CompatibleGlobalVar.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/config.llb/8.6CompatibleGlobalVar.vi"/>
 				<Item Name="BuildHelpPath.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/BuildHelpPath.vi"/>
+				<Item Name="Channel Abort Instructions.ctl" Type="VI" URL="/&lt;vilib&gt;/ChannelSupport/Channel Abort Instructions.ctl"/>
 				<Item Name="Check if File or Folder Exists.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Check if File or Folder Exists.vi"/>
 				<Item Name="Check Special Tags.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Check Special Tags.vi"/>
 				<Item Name="Clear Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Clear Errors.vi"/>
@@ -1193,7 +1192,12 @@ DirectoryIndex index.htm
 				<Item Name="VISA Lock Async.vi" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/VISA Lock Async.vi"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
+			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
+			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
+			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
+			<Item Name="Clear quench.vi" Type="VI" URL="../SCM_PS_AF/PS Driver/AMI 4xx/Clear quench.vi"/>
 			<Item Name="CurrentToField.ctl" Type="VI" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass/CurrentToField.ctl"/>
+			<Item Name="Get targets.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Get targets.vi"/>
 			<Item Name="InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx" Type="Document" URL="../FPGA Bitfiles/InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -1201,6 +1205,9 @@ DirectoryIndex index.htm
 			<Item Name="NiFpgaLv.dll" Type="Document" URL="NiFpgaLv.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
+			<Item Name="Real Time Stream-a[.](dbl).lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Real Time Stream-a[.](dbl).lvlib"/>
+			<Item Name="Step.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Step.vi"/>
+			<Item Name="Tag-class&apos;CurrentToField&apos;.lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;.lvlib"/>
 			<Item Name="Wait+.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Wait+.vi"/>
 			<Item Name="Write Model constants.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Write Model constants.vi"/>
 		</Item>
