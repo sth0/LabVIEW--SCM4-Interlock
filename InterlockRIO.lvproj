@@ -131,6 +131,7 @@ DirectoryIndex index.htm
 				<Item Name="Check Password.vi" Type="VI" URL="../SubVI/Check Password.vi"/>
 				<Item Name="Command Reply.vi" Type="VI" URL="../SubVI/Command Reply.vi"/>
 				<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass"/>
+				<Item Name="Detect change in control.vim" Type="VI" URL="../Detect change in control.vim"/>
 				<Item Name="Download Stored Trip File.vi" Type="VI" URL="../SubVI/Download Stored Trip File.vi"/>
 				<Item Name="format_configuration_commands.vi" Type="VI" URL="../SCM_PS_AF/PS Control Actor/format_configuration_commands.vi"/>
 				<Item Name="format_configuration_parameterless_commands.vi" Type="VI" URL="../SCM_PS_AF/PS Control Actor/format_configuration_parameterless_commands.vi"/>
@@ -1084,7 +1085,6 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="Detect change in control.vim" Type="VI" URL="../Detect change in control.vim"/>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../SCM_PS_AF/PS Driver/PS Driver.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
@@ -1195,9 +1195,6 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
-			<Item Name="Clear quench.vi" Type="VI" URL="../SCM_PS_AF/PS Driver/AMI 4xx/Clear quench.vi"/>
-			<Item Name="CurrentToField.ctl" Type="VI" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass/CurrentToField.ctl"/>
-			<Item Name="Get targets.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Get targets.vi"/>
 			<Item Name="InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx" Type="Document" URL="../FPGA Bitfiles/InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -1206,10 +1203,8 @@ DirectoryIndex index.htm
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
 			<Item Name="Real Time Stream-a[.](dbl).lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Real Time Stream-a[.](dbl).lvlib"/>
-			<Item Name="Step.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Step.vi"/>
 			<Item Name="Tag-class&apos;CurrentToField&apos;.lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;.lvlib"/>
 			<Item Name="Wait+.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Wait+.vi"/>
-			<Item Name="Write Model constants.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Write Model constants.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="32T Handler" Type="Source Distribution">
@@ -1223,7 +1218,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{A958CAFC-1A3B-4D63-9459-1FF770437BD4}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">51</Property>
+				<Property Name="Bld_version.build" Type="Int">52</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1255,7 +1250,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{362245B4-CFCE-4578-9ADC-CF933980DA4C}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">97</Property>
+				<Property Name="Bld_version.build" Type="Int">98</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.patch" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
