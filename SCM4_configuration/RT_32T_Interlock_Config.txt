@@ -1,0 +1,26 @@
+
+[FPGA Config Parameters]
+MGI RWA Section Options=2.0.1 %04Y%02m%02d %02H%02M%S%25u*~|.%d*~|.;*~|.%#_13g
+HTS LEM Scale=0x0000000000003200
+HTS Shunt Scale=0x0000000000000500
+LTS LEM Scale=0x0000000000005A00
+Crowbar Loop Time (mSec)=10
+Interlock Check Loop Time (mSec)=40
+Main Loop Time (mSec)=10
+Trip Threshold Currents=<3>0;50;50
+
+Turn Contactor OFF Current=0x0000000000002000
+Turn Contactor ON Current=0x0000000000006000
+Helium Low Levels=33
+Quench Loop Thresh=0x00000000000C0000
+SW1 Vout Thresh=0x0000000000780000
+Battery Voltage Scale=0x0000000000000320
+Battery Low Warn=450
+HTS Shunt Offset (V)=0x00000000000000D8
+# Low Readings=3
+PS-Disconnect Loop Time (mSec) =500
+Ramp To Zero Loop Time (mSec)=10
+LTS Shunt Scale=0x0000000000000790
+LTS Shunt Offset (V)=0x0000000000000000
+HTS Current Mismatch=0x0000000000040000
+LTS Current Mismatch=0x0000000000040000
