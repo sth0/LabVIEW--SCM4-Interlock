@@ -138,9 +138,13 @@ DirectoryIndex index.htm
 				<Item Name="AMI LHe Read Level Units.vi" Type="VI" URL="../SubVI/AMI M1700/AMI LHe Read Level Units.vi"/>
 				<Item Name="AMI LHe Read Level.vi" Type="VI" URL="../SubVI/AMI M1700/AMI LHe Read Level.vi"/>
 				<Item Name="AMI LHe Set Level Units.vi" Type="VI" URL="../SubVI/AMI M1700/AMI LHe Set Level Units.vi"/>
+				<Item Name="AMI PS Clear All.vi" Type="VI" URL="../SubVI/AMI PS Clear All.vi"/>
 				<Item Name="AMI PS Clear Both Quenches.vi" Type="VI" URL="../SubVI/AMI PS Clear Both Quenches.vi"/>
 				<Item Name="AMI PS Config and Open Both.vi" Type="VI" URL="../SubVI/AMI PS Config and Open Both.vi"/>
 				<Item Name="AMI PS Parse Status.vi" Type="VI" URL="../SubVI/AMI PS Parse Status.vi"/>
+				<Item Name="AMI PS Reset Both Comms.vi" Type="VI" URL="../SubVI/AMI PS Reset Both Comms.vi"/>
+				<Item Name="AMI PS Update Ramp Rate.vi" Type="VI" URL="../SubVI/AMI PS Update Ramp Rate.vi"/>
+				<Item Name="AMI PS Update Setpoint.vi" Type="VI" URL="../SubVI/AMI PS Update Setpoint.vi"/>
 				<Item Name="Check Password.vi" Type="VI" URL="../SubVI/Check Password.vi"/>
 				<Item Name="Command Reply.vi" Type="VI" URL="../SubVI/Command Reply.vi"/>
 				<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass"/>
@@ -175,6 +179,7 @@ DirectoryIndex index.htm
 				<Item Name="Interlock RT Load All Values and Start FPGA.vi" Type="VI" URL="../SubVI/Interlock RT Load All Values and Start FPGA.vi"/>
 				<Item Name="Interlock RT Open File and Write Header.vi" Type="VI" URL="../SubVI/Interlock RT Open File and Write Header.vi"/>
 				<Item Name="Interlock RT Open Server VI ref.vi" Type="VI" URL="../SubVI/Interlock RT Open Server VI ref.vi"/>
+				<Item Name="Interlock RT Read FPGA Config Parameters from File.vi" Type="VI" URL="../SubVI/Interlock RT Read FPGA Config Parameters from File.vi"/>
 				<Item Name="Interlock RT Read FPGA Parameters.vi" Type="VI" URL="../SubVI/Interlock RT Read FPGA Parameters.vi"/>
 				<Item Name="Interlock RT Save FPGA Config Parameters to File.vi" Type="VI" URL="../SubVI/Interlock RT Save FPGA Config Parameters to File.vi"/>
 				<Item Name="Interlock RT System Reporting.vi" Type="VI" URL="../SubVI/Interlock RT System Reporting.vi"/>
@@ -233,10 +238,6 @@ DirectoryIndex index.htm
 			<Item Name="TCP Write Length and Data.vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write Length and Data.vi"/>
 			<Item Name="TCP Write String+Term.vi" Type="VI" URL="../SubVI/TCP Functions/TCP Write String+Term.vi"/>
 		</Item>
-		<Item Name="AMI PS Clear All.vi" Type="VI" URL="../SubVI/AMI PS Clear All.vi"/>
-		<Item Name="AMI PS Reset Both Comms.vi" Type="VI" URL="../SubVI/AMI PS Reset Both Comms.vi"/>
-		<Item Name="AMI PS Update Ramp Rate.vi" Type="VI" URL="../SubVI/AMI PS Update Ramp Rate.vi"/>
-		<Item Name="AMI PS Update Setpoint.vi" Type="VI" URL="../SubVI/AMI PS Update Setpoint.vi"/>
 		<Item Name="Chassis" Type="cRIO Chassis">
 			<Property Name="crio.ProgrammingMode" Type="Str">fpga</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
@@ -942,8 +943,6 @@ DirectoryIndex index.htm
 						<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
 						<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 					</Item>
-					<Item Name="FPGA Current Mismatch.vi" Type="VI" URL="../SubVI/FPGA Current Mismatch.vi"/>
-					<Item Name="Get System Name.vi" Type="VI" URL="../SCM_PS_AF/NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
 				</Item>
 				<Item Name="Build Specifications" Type="Build">
 					<Item Name="Interlock_FPGA" Type="{F4C5E96F-7410-48A5-BB87-3559BC9B167F}">
@@ -1104,7 +1103,6 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="Interlock RT Read FPGA Config Parameters from File.vi" Type="VI" URL="../SubVI/Interlock RT Read FPGA Config Parameters from File.vi"/>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../SCM_PS_AF/PS Driver/PS Driver.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
@@ -1242,7 +1240,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{A958CAFC-1A3B-4D63-9459-1FF770437BD4}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">62</Property>
+				<Property Name="Bld_version.build" Type="Int">67</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1274,7 +1272,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{362245B4-CFCE-4578-9ADC-CF933980DA4C}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">108</Property>
+				<Property Name="Bld_version.build" Type="Int">109</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.patch" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
