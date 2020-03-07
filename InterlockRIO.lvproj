@@ -1208,7 +1208,6 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
-			<Item Name="Get System Name.vi" Type="VI" URL="../SCM_PS_AF/NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
 			<Item Name="InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx" Type="Document" URL="../FPGA Bitfiles/InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -2756,6 +2755,8 @@ DirectoryIndex index.htm
 						<Property Name="Comp.Xilinx.UseRecommended" Type="Bool">true</Property>
 						<Property Name="DefaultBuildSpec" Type="Bool">true</Property>
 						<Property Name="DestinationDirectory" Type="Path">FPGA Bitfiles</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePath" Type="Path">/Y/Winders Shared Folders/Interlock/FPGA Bitfiles/interlockrio_FPGATarget2_InterlockFPGA_sGsLzrmDcJA.lvbitx</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePathRelativeToProject" Type="Path">FPGA Bitfiles/interlockrio_FPGATarget2_InterlockFPGA_sGsLzrmDcJA.lvbitx</Property>
 						<Property Name="ProjectPath" Type="Path">/Y/Winders Shared Folders/Interlock/InterlockRIO.lvproj</Property>
 						<Property Name="RelativePath" Type="Bool">true</Property>
 						<Property Name="RunWhenLoaded" Type="Bool">false</Property>
@@ -2792,6 +2793,8 @@ DirectoryIndex index.htm
 						<Property Name="Comp.Xilinx.UseRecommended" Type="Bool">true</Property>
 						<Property Name="DefaultBuildSpec" Type="Bool">true</Property>
 						<Property Name="DestinationDirectory" Type="Path">FPGA Bitfiles</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePath" Type="Path">/Y/Winders Shared Folders/Interlock/FPGA Bitfiles/interlockrio_FPGATarget2_IOcardpinouttest_75Ua7ESkqvs.lvbitx</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePathRelativeToProject" Type="Path">FPGA Bitfiles/interlockrio_FPGATarget2_IOcardpinouttest_75Ua7ESkqvs.lvbitx</Property>
 						<Property Name="ProjectPath" Type="Path">/Y/Winders Shared Folders/Interlock/InterlockRIO.lvproj</Property>
 						<Property Name="RelativePath" Type="Bool">true</Property>
 						<Property Name="RunWhenLoaded" Type="Bool">false</Property>
@@ -2828,6 +2831,8 @@ DirectoryIndex index.htm
 						<Property Name="Comp.Xilinx.UseRecommended" Type="Bool">true</Property>
 						<Property Name="DefaultBuildSpec" Type="Bool">true</Property>
 						<Property Name="DestinationDirectory" Type="Path">FPGA Bitfiles</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePath" Type="Path">/Y/Winders Shared Folders/Interlock/FPGA Bitfiles/interlockrio_FPGATarget2_IOtest_RV4awqLtPSA.lvbitx</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePathRelativeToProject" Type="Path">FPGA Bitfiles/interlockrio_FPGATarget2_IOtest_RV4awqLtPSA.lvbitx</Property>
 						<Property Name="ProjectPath" Type="Path">/Y/Winders Shared Folders/Interlock/InterlockRIO.lvproj</Property>
 						<Property Name="RelativePath" Type="Bool">true</Property>
 						<Property Name="RunWhenLoaded" Type="Bool">false</Property>
@@ -2864,6 +2869,8 @@ DirectoryIndex index.htm
 						<Property Name="Comp.Xilinx.UseRecommended" Type="Bool">true</Property>
 						<Property Name="DefaultBuildSpec" Type="Bool">true</Property>
 						<Property Name="DestinationDirectory" Type="Path">FPGA Bitfiles</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePath" Type="Path">/Y/Winders Shared Folders/Interlock/FPGA Bitfiles/interlockrio_FPGATarget2_IOstuff10Hz_SISUEsg-GMk.lvbitx</Property>
+						<Property Name="NI.LV.FPGA.LastCompiledBitfilePathRelativeToProject" Type="Path">FPGA Bitfiles/interlockrio_FPGATarget2_IOstuff10Hz_SISUEsg-GMk.lvbitx</Property>
 						<Property Name="ProjectPath" Type="Path">/Y/Winders Shared Folders/Interlock/InterlockRIO.lvproj</Property>
 						<Property Name="RelativePath" Type="Bool">true</Property>
 						<Property Name="RunWhenLoaded" Type="Bool">false</Property>
@@ -2998,7 +3005,6 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
-			<Item Name="Get System Name.vi" Type="VI" URL="../SCM_PS_AF/NML_Data_Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
 			<Item Name="InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx" Type="Document" URL="../FPGA Bitfiles/InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
