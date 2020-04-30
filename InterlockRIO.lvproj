@@ -119,7 +119,6 @@ DirectoryIndex index.htm
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
 		<Item Name="NML Utilties" Type="Folder">
-			<Item Name="Delete Oldest File.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Delete Oldest File.vi"/>
 			<Item Name="Extract Double From String.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Double From String.vi"/>
 			<Item Name="Extract Doubles.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Doubles.vi"/>
 			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
@@ -149,6 +148,7 @@ DirectoryIndex index.htm
 				<Item Name="AMI PS Update Ramp Rate.vi" Type="VI" URL="../SubVI/AMI PS Update Ramp Rate.vi"/>
 				<Item Name="AMI PS Update Setpoint.vi" Type="VI" URL="../SubVI/AMI PS Update Setpoint.vi"/>
 				<Item Name="Check Password.vi" Type="VI" URL="../SubVI/Check Password.vi"/>
+				<Item Name="Cleanup Log Folder.vi" Type="VI" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SubVI/Cleanup Log Folder.vi"/>
 				<Item Name="Command Reply.vi" Type="VI" URL="../SubVI/Command Reply.vi"/>
 				<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass"/>
 				<Item Name="Detect change in control.vim" Type="VI" URL="../Detect change in control.vim"/>
@@ -1097,7 +1097,6 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="Cleanup Log Folder.vi" Type="VI" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SubVI/Cleanup Log Folder.vi"/>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../SCM_PS_AF/PS Driver/PS Driver.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
@@ -1216,6 +1215,7 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
+			<Item Name="Delete Oldest File.vi" Type="VI" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SubVI/Delete Oldest File.vi"/>
 			<Item Name="InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx" Type="Document" URL="../FPGA Bitfiles/InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -1241,7 +1241,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/InterlockRIO_32T Handler_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">70</Property>
+				<Property Name="Bld_version.build" Type="Int">71</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1276,7 +1276,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/InterlockRIO_32T Interlock System_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">111</Property>
+				<Property Name="Bld_version.build" Type="Int">112</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.patch" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
@@ -1363,7 +1363,7 @@ DirectoryIndex index.htm
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
 		<Item Name="NML Utilties" Type="Folder">
-			<Item Name="Delete Oldest File.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Delete Oldest File.vi"/>
+			<Item Name="Delete Oldest File.vi" Type="VI" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SubVI/Delete Oldest File.vi"/>
 			<Item Name="Extract Double From String.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Double From String.vi"/>
 			<Item Name="Extract Doubles.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Doubles.vi"/>
 			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
@@ -3019,6 +3019,7 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
+			<Item Name="Cleanup Log Folder.vi" Type="VI" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SubVI/Cleanup Log Folder.vi"/>
 			<Item Name="InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx" Type="Document" URL="../FPGA Bitfiles/InterlockRIO_FPGATarget_SimpleMain_kIqtFShNja8.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
