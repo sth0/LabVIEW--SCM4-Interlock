@@ -118,6 +118,10 @@ DirectoryIndex index.htm
 		<Property Name="target.WebServer.ViAccess" Type="Str">+*</Property>
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
+		<Item Name="Configuration Files" Type="Folder">
+			<Item Name="RT_32T_Interlock_Config.txt" Type="Document" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SCM4_configuration/RT_32T_Interlock_Config.txt"/>
+			<Item Name="SCM4_ps_config.ini" Type="Document" URL="//vmware-host/Shared Folders/Winders Shared Folders/Interlock/SCM4_configuration/SCM4_ps_config.ini"/>
+		</Item>
 		<Item Name="NML Utilties" Type="Folder">
 			<Item Name="Extract Double From String.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Double From String.vi"/>
 			<Item Name="Extract Doubles.vi" Type="VI" URL="../../NML_Data_Acquisition/Sub VIs/Extract Doubles.vi"/>
@@ -1221,7 +1225,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/InterlockRIO_32T Handler_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">76</Property>
+				<Property Name="Bld_version.build" Type="Int">78</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1256,7 +1260,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/InterlockRIO_32T Interlock System_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">117</Property>
+				<Property Name="Bld_version.build" Type="Int">119</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.patch" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
