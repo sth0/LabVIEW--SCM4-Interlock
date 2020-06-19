@@ -1,0 +1,57 @@
+FPGA Parameters (Config)
+
+Ch Scale
+HTS Shunt Offset (V)
+LTS Shunt Offset (V)
+Crowbar Loop Time (ms)
+Ramp To Zero Loop Time (ms)
+Interlock Check Loop Time (ms)
+Trip Threshold Currents
+Turn Contactor OFF Current
+Turn Contactor ON Current
+Quench Loop Thresh
+SW1 Vout Thresh
+HTS Current Mismatch
+LTS Current Mismatch
+DAQ Loop Timer (Ticks)
+ Crowbar Reset Countdown Length (ms)
+
+FPGA Variables (Read Only)
+HTS LEM
+HTS Shunt
+LTS LEM
+LTS Shunt
+
+RT System Parameters (Config)
+Battery Low Warn
+Helium Low Level
+# Low Readings
+Notification Email
+Helium Level #1 VISA Resource
+Helium Level #2 VISA Resource
+LTS Power Supply Control
+HTS Power Supply Control
+Prologix GPIB Address
+LTS DMM GPIB
+HTS DMM GPIB
+
+RT System Variables (Read Only)
+Version FPGA
+Version RT System
+Start DateStamp
+LHe Level 1
+LHe Level 2
+
+
+RT System Parameters (Operation)
+Setpoint [T]
+Slew rate [T/min]
+PS Action
+Clear Quench
+
+RT System Variables (Operation)
+Field [T]
+
+
+
+
