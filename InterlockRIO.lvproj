@@ -164,11 +164,10 @@ DirectoryIndex index.htm
 				<Item Name="Check Password.vi" Type="VI" URL="../RT SubVIs/Check Password.vi"/>
 				<Item Name="Cleanup Log Folder.vi" Type="VI" URL="../RT SubVIs/Cleanup Log Folder.vi"/>
 				<Item Name="Command Reply.vi" Type="VI" URL="../RT SubVIs/Command Reply.vi"/>
-				<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass"/>
 				<Item Name="Detect change in control.vim" Type="VI" URL="../Detect change in control.vim"/>
 				<Item Name="Download Stored Trip File.vi" Type="VI" URL="../RT SubVIs/Download Stored Trip File.vi"/>
-				<Item Name="format_configuration_commands.vi" Type="VI" URL="../SCM_PS_AF/PS Control Actor/format_configuration_commands.vi"/>
-				<Item Name="format_configuration_parameterless_commands.vi" Type="VI" URL="../SCM_PS_AF/PS Control Actor/format_configuration_parameterless_commands.vi"/>
+				<Item Name="format_configuration_commands.vi" Type="VI" URL="../../SCM PS AF/PS Control Actor/format_configuration_commands.vi"/>
+				<Item Name="format_configuration_parameterless_commands.vi" Type="VI" URL="../../SCM PS AF/PS Control Actor/format_configuration_parameterless_commands.vi"/>
 				<Item Name="FPGA Crowbar State.ctl" Type="VI" URL="../FPGA SubVIs/FPGA Crowbar State.ctl"/>
 				<Item Name="HP3458 Read Prologix.vi" Type="VI" URL="../RT SubVIs/HP3458 Read Prologix.vi"/>
 				<Item Name="Interlock 32T FPGA Configure Parameters.ctl" Type="VI" URL="../RT SubVIs/Interlock 32T FPGA Configure Parameters.ctl"/>
@@ -1061,7 +1060,7 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="PS Driver.lvlib" Type="Library" URL="../SCM_PS_AF/PS Driver/PS Driver.lvlib"/>
+		<Item Name="PS Driver.lvlib" Type="Library" URL="../../SCM PS AF/PS Driver/PS Driver.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Current VIs Parent Directory__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Current VIs Parent Directory__ogtk.vi"/>
@@ -1127,7 +1126,6 @@ DirectoryIndex index.htm
 				<Item Name="Error Code Database.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Code Database.vi"/>
 				<Item Name="ErrWarn.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/ErrWarn.ctl"/>
 				<Item Name="eventvkey.ctl" Type="VI" URL="/&lt;vilib&gt;/event_ctls.llb/eventvkey.ctl"/>
-				<Item Name="ex_CorrectErrorChain.vi" Type="VI" URL="/&lt;vilib&gt;/express/express shared/ex_CorrectErrorChain.vi"/>
 				<Item Name="Find Tag.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Find Tag.vi"/>
 				<Item Name="Format Message String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Format Message String.vi"/>
 				<Item Name="General Error Handler Core CORE.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/General Error Handler Core CORE.vi"/>
@@ -1160,7 +1158,6 @@ DirectoryIndex index.htm
 				<Item Name="Set String Value.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Set String Value.vi"/>
 				<Item Name="Simple Error Handler.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Simple Error Handler.vi"/>
 				<Item Name="Space Constant.vi" Type="VI" URL="/&lt;vilib&gt;/dlg_ctls.llb/Space Constant.vi"/>
-				<Item Name="subFile Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/express/express input/FileDialogBlock.llb/subFile Dialog.vi"/>
 				<Item Name="System Exec.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/system.llb/System Exec.vi"/>
 				<Item Name="TagReturnType.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/TagReturnType.ctl"/>
 				<Item Name="TCP Listen Internal List.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/tcp.llb/TCP Listen Internal List.vi"/>
@@ -1179,6 +1176,11 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
+			<Item Name="Clear buffer.vi" Type="VI" URL="../SCM_PS_AF/PS Driver/AMI 4xx/Clear buffer.vi"/>
+			<Item Name="Clear quench.vi" Type="VI" URL="../SCM_PS_AF/PS Driver/AMI 4xx/Clear quench.vi"/>
+			<Item Name="CurrentToField.ctl" Type="VI" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass/CurrentToField.ctl"/>
+			<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../SCM_PS_AF/CurrentToField/CurrentToField.lvclass"/>
+			<Item Name="Get targets.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Get targets.vi"/>
 			<Item Name="interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx" Type="Document" URL="../FPGA Bitfiles/interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -1186,8 +1188,11 @@ DirectoryIndex index.htm
 			<Item Name="NiFpgaLv.dll" Type="Document" URL="NiFpgaLv.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
+			<Item Name="PS Driver AMI4xx.lvclass" Type="LVClass" URL="../SCM_PS_AF/PS Driver/AMI 4xx/PS Driver AMI4xx.lvclass"/>
 			<Item Name="Real Time Stream-a[.](dbl).lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Real Time Stream-a[.](dbl).lvlib"/>
+			<Item Name="Step.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Step.vi"/>
 			<Item Name="Tag-class&apos;CurrentToField&apos;.lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;.lvlib"/>
+			<Item Name="Write Model constants.vi" Type="VI" URL="../SCM_PS_AF/CurrentToField/Write Model constants.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Interlock 32T Handler" Type="Source Distribution">
