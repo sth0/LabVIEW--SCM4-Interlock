@@ -1236,7 +1236,6 @@ DirectoryIndex index.htm
 				<Property Name="App_INI_aliasGUID" Type="Str">{8D244923-DDB2-4052-9B59-BD28E30C9DDC}</Property>
 				<Property Name="App_INI_GUID" Type="Str">{BC96EA77-CF7B-48B0-8C69-283073B0B019}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
-				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{496BC36D-0C20-42A5-B249-2E363DA7744B}</Property>
 				<Property Name="Bld_buildSpecDescription" Type="Str">Main RT System for SCM4 32T HTS Magnet Quench Detection and Protection</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">SCM4 Interlock RT Host</Property>
@@ -1252,7 +1251,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_version.build" Type="Int">176</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.minor" Type="Int">11</Property>
-				<Property Name="Bld_version.patch" Type="Int">1</Property>
+				<Property Name="Bld_version.patch" Type="Int">2</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1263,7 +1262,7 @@ DirectoryIndex index.htm
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Source[0].Container.applyDestination" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{54325F5A-9F85-4DBD-B3AF-D06A52F6EF7E}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{A7E45C7B-441D-4134-A3E5-EDBF64EC4D04}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
