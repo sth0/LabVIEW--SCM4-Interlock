@@ -204,6 +204,7 @@ DirectoryIndex index.htm
 				<Item Name="PS Action Control.ctl" Type="VI" URL="../RT SubVIs/PS Action Control.ctl"/>
 				<Item Name="Rsync Log Files to Server.vi" Type="VI" URL="../RT SubVIs/Rsync Log Files to Server.vi"/>
 				<Item Name="RT System Auth Level.ctl" Type="VI" URL="../RT SubVIs/RT System Auth Level.ctl"/>
+				<Item Name="SCM4 Interlock RT Host - Channels.vi" Type="VI" URL="../SCM4 Interlock RT Host - Channels.vi"/>
 				<Item Name="SCM4_PS_get_status.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_get_status.vi"/>
 				<Item Name="SCM4_PS_setup.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_setup.vi"/>
 				<Item Name="SCM4_PS_Update_Action.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_Update_Action.vi"/>
@@ -243,7 +244,6 @@ DirectoryIndex index.htm
 				<Item Name="TCP Write String+Term.vi" Type="VI" URL="../RT SubVIs/TCP Functions/TCP Write String+Term.vi"/>
 			</Item>
 			<Item Name="SCM4 Interlock 32T Handler.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock 32T Handler.vi"/>
-			<Item Name="SCM4 Interlock RT Host - Channels.vi" Type="VI" URL="../SCM4 Interlock RT Host - Channels.vi"/>
 			<Item Name="SCM4 Interlock RT Host.vi" Type="VI" URL="../SCM4 Interlock RT Host.vi"/>
 		</Item>
 		<Item Name="Chassis" Type="cRIO Chassis">
@@ -1213,7 +1213,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interloc 32T Handler log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">137</Property>
+				<Property Name="Bld_version.build" Type="Int">138</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1248,10 +1248,9 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">179</Property>
+				<Property Name="Bld_version.build" Type="Int">180</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
-				<Property Name="Bld_version.minor" Type="Int">11</Property>
-				<Property Name="Bld_version.patch" Type="Int">3</Property>
+				<Property Name="Bld_version.minor" Type="Int">12</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1262,7 +1261,7 @@ DirectoryIndex index.htm
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Source[0].Container.applyDestination" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{4DBDE351-BD0F-4658-9956-E77E8D572D14}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{34E661A5-6C26-44AA-9C8B-434B942842FE}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
