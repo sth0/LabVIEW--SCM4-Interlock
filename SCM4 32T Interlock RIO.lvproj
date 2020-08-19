@@ -134,7 +134,6 @@ DirectoryIndex index.htm
 			<Item Name="Delete Oldest File.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Delete Oldest File.vi"/>
 			<Item Name="Extract Double From String.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Extract Double From String.vi"/>
 			<Item Name="Extract Doubles.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Extract Doubles.vi"/>
-			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
 			<Item Name="Get System Name.vi" Type="VI" URL="../../NML Data Acquisition/NHMFL SCM PS Control/Get System Name.vi"/>
 			<Item Name="NML Assert Ren.vi" Type="VI" URL="../../NML Data Acquisition/VISA stuff/NML Assert Ren.vi"/>
 			<Item Name="NML Async Lock.vi" Type="VI" URL="../../NML Data Acquisition/VISA stuff/NML Async Lock.vi"/>
@@ -1187,6 +1186,7 @@ DirectoryIndex index.htm
 				<Item Name="Wait for RQS.VI" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/Wait for RQS.VI"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
+			<Item Name="Find Local NHMFL ENET Address.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Find Local NHMFL ENET Address.vi"/>
 			<Item Name="interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx" Type="Document" URL="../FPGA Bitfiles/interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
