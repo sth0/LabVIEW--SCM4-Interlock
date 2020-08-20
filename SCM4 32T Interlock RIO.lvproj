@@ -1037,7 +1037,7 @@ DirectoryIndex index.htm
 						<Property Name="Comp.CustomXilinxParameters" Type="Str"></Property>
 						<Property Name="Comp.MaxFanout" Type="Int">-1</Property>
 						<Property Name="Comp.RandomSeed" Type="Bool">false</Property>
-						<Property Name="Comp.Version.Build" Type="Int">98</Property>
+						<Property Name="Comp.Version.Build" Type="Int">99</Property>
 						<Property Name="Comp.Version.Fix" Type="Int">7</Property>
 						<Property Name="Comp.Version.Major" Type="Int">3</Property>
 						<Property Name="Comp.Version.Minor" Type="Int">3</Property>
@@ -1213,7 +1213,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interloc 32T Handler log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">138</Property>
+				<Property Name="Bld_version.build" Type="Int">139</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1248,7 +1248,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">180</Property>
+				<Property Name="Bld_version.build" Type="Int">181</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.minor" Type="Int">12</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
