@@ -204,6 +204,10 @@ DirectoryIndex index.htm
 				<Item Name="Rsync Log Files to Server.vi" Type="VI" URL="../RT SubVIs/Rsync Log Files to Server.vi"/>
 				<Item Name="RT System Auth Level.ctl" Type="VI" URL="../RT SubVIs/RT System Auth Level.ctl"/>
 				<Item Name="SCM4 Interlock Battery Heartbeat.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Battery Heartbeat.vi"/>
+				<Item Name="SCM4 Interlock Battery Read Alarms.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Battery Read Alarms.vi"/>
+				<Item Name="SCM4 Interlock Debug Times.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Debug Times.vi"/>
+				<Item Name="SCM4 Interlock External Rampdown.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock External Rampdown.vi"/>
+				<Item Name="SCM4 Interlock Global Debug.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Global Debug.vi"/>
 				<Item Name="SCM4 Interlock RT Host - Channels.vi" Type="VI" URL="../SCM4 Interlock RT Host - Channels.vi"/>
 				<Item Name="SCM4_PS_get_status.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_get_status.vi"/>
 				<Item Name="SCM4_PS_setup.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_setup.vi"/>
@@ -261,7 +265,7 @@ DirectoryIndex index.htm
 </CLIPDeclarationSet></Property>
 				<Property Name="NI.LV.FPGA.CompileConfigString" Type="Str">cRIO-9064/DEBUG,False;/Clk40/falsefalseDEBUGFALSEFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQSIMULATE_PDQ_PETFALSESIMULATE_PS_CROWBARFALSETARGET_TYPEFPGA</Property>
 				<Property Name="NI.LV.FPGA.Version" Type="Int">6</Property>
-				<Property Name="niFpga_TopLevelVIID" Type="Path">/Y/Winders LV 19/SCM4 Interlock/FPGA SubVIs/Fault Record and Reset.vi</Property>
+				<Property Name="niFpga_TopLevelVIID" Type="Path">/Y/Winders LV 19/SCM4 Interlock/FPGA SubVIs/SCM4 Interlock FPGA.vi</Property>
 				<Property Name="Resource Name" Type="Str">RIO0</Property>
 				<Property Name="Target Class" Type="Str">cRIO-9064</Property>
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
@@ -1080,7 +1084,7 @@ DirectoryIndex index.htm
 						<Property Name="Comp.CustomXilinxParameters" Type="Str"></Property>
 						<Property Name="Comp.MaxFanout" Type="Int">-1</Property>
 						<Property Name="Comp.RandomSeed" Type="Bool">false</Property>
-						<Property Name="Comp.Version.Build" Type="Int">103</Property>
+						<Property Name="Comp.Version.Build" Type="Int">104</Property>
 						<Property Name="Comp.Version.Fix" Type="Int">0</Property>
 						<Property Name="Comp.Version.Major" Type="Int">3</Property>
 						<Property Name="Comp.Version.Minor" Type="Int">4</Property>
@@ -1117,8 +1121,6 @@ DirectoryIndex index.htm
 			</Item>
 		</Item>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../../NML Data Acquisition/SCM PS Actor Framework/PS Driver/PS Driver.lvlib"/>
-		<Item Name="SCM4 Interlock Battery Read Alarms.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Battery Read Alarms.vi"/>
-		<Item Name="SCM4 Interlock External Rampdown.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock External Rampdown.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Current VIs Parent Directory__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Current VIs Parent Directory__ogtk.vi"/>
@@ -1258,7 +1260,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interloc 32T Handler log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">150</Property>
+				<Property Name="Bld_version.build" Type="Int">153</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1293,7 +1295,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">192</Property>
+				<Property Name="Bld_version.build" Type="Int">194</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.minor" Type="Int">13</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
