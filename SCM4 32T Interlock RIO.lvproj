@@ -208,6 +208,7 @@ DirectoryIndex index.htm
 				<Item Name="SCM4 Interlock Debug Times.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Debug Times.vi"/>
 				<Item Name="SCM4 Interlock External Rampdown.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock External Rampdown.vi"/>
 				<Item Name="SCM4 Interlock Global Debug.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Global Debug.vi"/>
+				<Item Name="SCM4 Interlock Record Error Conditional.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Record Error Conditional.vi"/>
 				<Item Name="SCM4 Interlock RT Host - Channels.vi" Type="VI" URL="../SCM4 Interlock RT Host - Channels.vi"/>
 				<Item Name="SCM4_PS_get_status.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_get_status.vi"/>
 				<Item Name="SCM4_PS_setup.vi" Type="VI" URL="../RT SubVIs/SCM4_PS_setup.vi"/>
@@ -265,6 +266,7 @@ DirectoryIndex index.htm
 </CLIPDeclarationSet></Property>
 				<Property Name="NI.LV.FPGA.CompileConfigString" Type="Str">cRIO-9064/DEBUG,False;/Clk40/falsefalseDEBUGFALSEFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQSIMULATE_PDQ_PETFALSESIMULATE_PS_CROWBARFALSETARGET_TYPEFPGA</Property>
 				<Property Name="NI.LV.FPGA.Version" Type="Int">6</Property>
+				<Property Name="niFpga_TopLevelVIID" Type="Path">/Y/Winders LV 19/SCM4 Interlock/FPGA SubVIs/SCM4 Interlock FPGA.vi</Property>
 				<Property Name="Resource Name" Type="Str">RIO0</Property>
 				<Property Name="Target Class" Type="Str">cRIO-9064</Property>
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
@@ -1116,7 +1118,6 @@ DirectoryIndex index.htm
 			</Item>
 		</Item>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../../NML Data Acquisition/SCM PS Actor Framework/PS Driver/PS Driver.lvlib"/>
-		<Item Name="SCM4 Interlock Record Error Conditional.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Record Error Conditional.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Current VIs Parent Directory__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/file/file.llb/Current VIs Parent Directory__ogtk.vi"/>
@@ -1256,7 +1257,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interloc 32T Handler log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">157</Property>
+				<Property Name="Bld_version.build" Type="Int">158</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
@@ -1291,9 +1292,9 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">198</Property>
+				<Property Name="Bld_version.build" Type="Int">199</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
-				<Property Name="Bld_version.minor" Type="Int">14</Property>
+				<Property Name="Bld_version.minor" Type="Int">16</Property>
 				<Property Name="Bld_version.patch" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
@@ -1305,7 +1306,7 @@ DirectoryIndex index.htm
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Source[0].Container.applyDestination" Type="Bool">true</Property>
-				<Property Name="Source[0].itemID" Type="Str">{1DBACFA9-B8B0-4B5A-9AA4-3BFB5B57BDA8}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{010F185F-E58A-452F-A8E0-4033F775F87C}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
