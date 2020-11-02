@@ -176,6 +176,7 @@ DirectoryIndex index.htm
 				<Item Name="Interlock 32T FPGA Ref.ctl" Type="VI" URL="../RT SubVIs/Interlock 32T FPGA Ref.ctl"/>
 				<Item Name="Interlock 32T Net Conn Handler.ctl" Type="VI" URL="../RT SubVIs/Interlock 32T Net Conn Handler.ctl"/>
 				<Item Name="Interlock Read Param File and set FPGA.vi" Type="VI" URL="../RT SubVIs/Interlock Read Param File and set FPGA.vi"/>
+				<Item Name="Interlock RT Battery Monitor.vi" Type="VI" URL="../RT SubVIs/Interlock RT Battery Monitor.vi"/>
 				<Item Name="Interlock RT Close File.vi" Type="VI" URL="../RT SubVIs/Interlock RT Close File.vi"/>
 				<Item Name="Interlock RT Command Logging.vi" Type="VI" URL="../RT SubVIs/Interlock RT Command Logging.vi"/>
 				<Item Name="Interlock RT FPGA Status Info.ctl" Type="VI" URL="../RT SubVIs/Interlock RT FPGA Status Info.ctl"/>
@@ -1231,7 +1232,6 @@ DirectoryIndex index.htm
 			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
 			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
 			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
-			<Item Name="Interlock RT Battery Monitor.vi" Type="VI" URL="../RT SubVIs/Interlock RT Battery Monitor.vi"/>
 			<Item Name="interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx" Type="Document" URL="../FPGA Bitfiles/interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
