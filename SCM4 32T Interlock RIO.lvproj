@@ -171,6 +171,7 @@ DirectoryIndex index.htm
 				<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/CurrentToField/CurrentToField.lvclass"/>
 				<Item Name="Detect change in control.vim" Type="VI" URL="../Detect change in control.vim"/>
 				<Item Name="Download Stored Trip File.vi" Type="VI" URL="../RT SubVIs/Download Stored Trip File.vi"/>
+				<Item Name="Find Private NHMFL ENET Address.vi" Type="VI" URL="../RT SubVIs/Find Private NHMFL ENET Address.vi"/>
 				<Item Name="format_configuration_commands.vi" Type="VI" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/PS Control Actor/format_configuration_commands.vi"/>
 				<Item Name="format_configuration_parameterless_commands.vi" Type="VI" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/PS Control Actor/format_configuration_parameterless_commands.vi"/>
 				<Item Name="FPGA Crowbar State.ctl" Type="VI" URL="../FPGA SubVIs/FPGA Crowbar State.ctl"/>
@@ -1121,7 +1122,6 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="Find Private NHMFL ENET Address.vi" Type="VI" URL="../RT SubVIs/Find Private NHMFL ENET Address.vi"/>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/PS Driver/PS Driver.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
@@ -1282,9 +1282,9 @@ DirectoryIndex index.htm
 				<Item Name="Wait for RQS.VI" Type="VI" URL="/&lt;vilib&gt;/Instr/_visa.llb/Wait for RQS.VI"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
-			<Item Name="_ChannelSupport.lvlib" Type="Library" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/_ChannelSupport.lvlib"/>
-			<Item Name="ChannelProbePositionAndTitle.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbePositionAndTitle.vi"/>
-			<Item Name="ChannelProbeWindowStagger.vi" Type="VI" URL="/&lt;resource&gt;/ChannelSupport/_ChannelSupport/ChannelProbeWindowStagger.vi"/>
+			<Item Name="Endpoint.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/Endpoint.vi"/>
+			<Item Name="EndpointRead.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/EndpointRead.vi"/>
+			<Item Name="Instantiate.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/Instantiate.vi"/>
 			<Item Name="interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx" Type="Document" URL="../FPGA Bitfiles/interlockrio_FPGATarget_SCM4InterlockFPG_FNZ+H2YSybA.lvbitx"/>
 			<Item Name="kernel32.dll" Type="Document" URL="kernel32.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -1292,8 +1292,11 @@ DirectoryIndex index.htm
 			<Item Name="NiFpgaLv.dll" Type="Document" URL="NiFpgaLv.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
+			<Item Name="Read With Abort.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/Read With Abort.vi"/>
+			<Item Name="Read.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/Read.vi"/>
 			<Item Name="Real Time Stream-a[.](dbl).lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Real Time Stream-a[.](dbl).lvlib"/>
-			<Item Name="Tag-class&apos;CurrentToField&apos;.lvlib" Type="Library" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;.lvlib"/>
+			<Item Name="Write With Abort.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/Write With Abort.vi"/>
+			<Item Name="Write.vi" Type="VI" URL="/&lt;extravilib&gt;/ChannelInstances/Tag-class&apos;CurrentToField&apos;/Write.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="SCM4 Interlock 32T Handler" Type="Source Distribution">
@@ -1301,16 +1304,15 @@ DirectoryIndex index.htm
 				<Property Name="Bld_buildCacheID" Type="Str">{2E0886F4-1306-4DB6-88A3-7C7E8FC7FB4B}</Property>
 				<Property Name="Bld_buildSpecDescription" Type="Str">Network connection handler launched asynchronously for each network client connection.</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">SCM4 Interlock 32T Handler</Property>
-				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
 				<Property Name="Bld_localDestDir" Type="Path">../Builds/SCM4 Interlock 32T Handler</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{A958CAFC-1A3B-4D63-9459-1FF770437BD4}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interloc 32T Handler log.txt</Property>
+				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock 32T Handler Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">189</Property>
+				<Property Name="Bld_version.build" Type="Int">195</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Bld_version.minor" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
@@ -1320,7 +1322,7 @@ DirectoryIndex index.htm
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{8A107A42-CBEF-42AD-B3E7-0CF7668DDCBD}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{23E065D5-B748-4DD8-9A83-105E0113329D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock 32T Handler.vi</Property>
@@ -1334,30 +1336,18 @@ DirectoryIndex index.htm
 				<Property Name="Bld_buildSpecDescription" Type="Str">Main RT System for SCM4 32T HTS Magnet Quench Detection and Protection
 Source Distribution for Interlock RT Host to share globals and circular buffer with clients</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">SCM4 Interlock RT Host</Property>
-				<Property Name="Bld_excludedDirectory[0]" Type="Path">vi.lib</Property>
-				<Property Name="Bld_excludedDirectory[0].pathType" Type="Str">relativeToAppDir</Property>
-				<Property Name="Bld_excludedDirectory[1]" Type="Path">resource/objmgr</Property>
-				<Property Name="Bld_excludedDirectory[1].pathType" Type="Str">relativeToAppDir</Property>
-				<Property Name="Bld_excludedDirectory[2]" Type="Path">/C/ProgramData/National Instruments/InstCache/20.0</Property>
-				<Property Name="Bld_excludedDirectory[3]" Type="Path">/C/Users/Scott Hannahs/Documents/LabVIEW Data/2020(32-bit)/ExtraVILib</Property>
-				<Property Name="Bld_excludedDirectory[4]" Type="Path">instr.lib</Property>
-				<Property Name="Bld_excludedDirectory[4].pathType" Type="Str">relativeToAppDir</Property>
-				<Property Name="Bld_excludedDirectory[5]" Type="Path">user.lib</Property>
-				<Property Name="Bld_excludedDirectory[5].pathType" Type="Str">relativeToAppDir</Property>
-				<Property Name="Bld_excludedDirectoryCount" Type="Int">6</Property>
-				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
 				<Property Name="Bld_localDestDir" Type="Path">../Builds/SCM4 Interlock RT Host</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{7CDB7B1B-0616-42BF-99AF-C702F3C73170}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_userLogFile" Type="Path">../Builds/Interlock RIO_SCM4 Interlock RT Host_log.txt</Property>
+				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">233</Property>
+				<Property Name="Bld_version.build" Type="Int">239</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.minor" Type="Int">17</Property>
-				<Property Name="Bld_version.patch" Type="Int">1</Property>
+				<Property Name="Bld_version.patch" Type="Int">3</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1365,7 +1355,7 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{8A107A42-CBEF-42AD-B3E7-0CF7668DDCBD}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{8BE5354C-F493-4F44-A3D7-81262A84FA2D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
@@ -1392,15 +1382,15 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Bld_buildCacheID" Type="Str">{367B9056-A3EF-4387-99FE-3C49C611D5B6}</Property>
 				<Property Name="Bld_buildSpecDescription" Type="Str">Stub startup application to launch source distribution</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">SCM4 Launch Interlock RT</Property>
-				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
 				<Property Name="Bld_excludeLibraryItems" Type="Bool">true</Property>
 				<Property Name="Bld_excludePolymorphicVIs" Type="Bool">true</Property>
 				<Property Name="Bld_localDestDir" Type="Path">../Builds/SCM4 Launch Interlock RT</Property>
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{EBAC4D59-1F49-405A-9F86-9F315A81E0DD}</Property>
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
-				<Property Name="Bld_version.build" Type="Int">8</Property>
+				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Launch Interlock RT Log.txt</Property>
+				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
+				<Property Name="Bld_version.build" Type="Int">14</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin/startup.rtexe</Property>
@@ -1411,7 +1401,7 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{8A107A42-CBEF-42AD-B3E7-0CF7668DDCBD}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{23E065D5-B748-4DD8-9A83-105E0113329D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Launch Interlock RT.vi</Property>
