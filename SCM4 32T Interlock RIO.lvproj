@@ -171,6 +171,7 @@ DirectoryIndex index.htm
 				<Item Name="CurrentToField.lvclass" Type="LVClass" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/CurrentToField/CurrentToField.lvclass"/>
 				<Item Name="Detect change in control.vim" Type="VI" URL="../Detect change in control.vim"/>
 				<Item Name="Download Stored Trip File.vi" Type="VI" URL="../RT SubVIs/Download Stored Trip File.vi"/>
+				<Item Name="Find Non-NHMFL Enet.vi" Type="VI" URL="../RT SubVIs/Find Non-NHMFL Enet.vi"/>
 				<Item Name="Find Private NHMFL ENET Address.vi" Type="VI" URL="../RT SubVIs/Find Private NHMFL ENET Address.vi"/>
 				<Item Name="format_configuration_commands.vi" Type="VI" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/PS Control Actor/format_configuration_commands.vi"/>
 				<Item Name="format_configuration_parameterless_commands.vi" Type="VI" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/PS Control Actor/format_configuration_parameterless_commands.vi"/>
@@ -208,6 +209,7 @@ DirectoryIndex index.htm
 				<Item Name="Parse Prologix Controller List.vi" Type="VI" URL="../RT SubVIs/Parse Prologix Controller List.vi"/>
 				<Item Name="Prologix Initialize.vi" Type="VI" URL="../RT SubVIs/Prologix Initialize.vi"/>
 				<Item Name="PS Action Control.ctl" Type="VI" URL="../RT SubVIs/PS Action Control.ctl"/>
+				<Item Name="Reset Prologix IP Address.vi" Type="VI" URL="../RT SubVIs/Reset Prologix IP Address.vi"/>
 				<Item Name="Rsync Log Files to Server.vi" Type="VI" URL="../RT SubVIs/Rsync Log Files to Server.vi"/>
 				<Item Name="RT System Auth Level.ctl" Type="VI" URL="../RT SubVIs/RT System Auth Level.ctl"/>
 				<Item Name="SCM4 Interlock Battery Heartbeat.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Battery Heartbeat.vi"/>
@@ -1124,9 +1126,7 @@ DirectoryIndex index.htm
 				<Property Name="crio.ModuleContainerType" Type="Str">crio.RSIModuleContainer</Property>
 			</Item>
 		</Item>
-		<Item Name="Find Non-NHMFL Enet.vi" Type="VI" URL="../RT SubVIs/Find Non-NHMFL Enet.vi"/>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../../NML Data Acquisition LV20/SCM PS Actor Framework/PS Driver/PS Driver.lvlib"/>
-		<Item Name="Reset Prologix IP Address.vi" Type="VI" URL="../RT SubVIs/Reset Prologix IP Address.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Array Size(s)__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/lvdata/lvdata.llb/Array Size(s)__ogtk.vi"/>
@@ -1313,7 +1313,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock 32T Handler Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">198</Property>
+				<Property Name="Bld_version.build" Type="Int">199</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Bld_version.minor" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
@@ -1345,10 +1345,9 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">244</Property>
+				<Property Name="Bld_version.build" Type="Int">245</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
-				<Property Name="Bld_version.minor" Type="Int">18</Property>
-				<Property Name="Bld_version.patch" Type="Int">1</Property>
+				<Property Name="Bld_version.minor" Type="Int">19</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1356,7 +1355,7 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{52D8E38C-E949-468A-AF7D-460FC547A3F3}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{6E511095-8BE3-44E2-8DCB-9490F5AD975D}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
