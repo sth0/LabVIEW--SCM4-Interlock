@@ -163,6 +163,7 @@ DirectoryIndex index.htm
 				<Item Name="AMI PS Config and Open Both.vi" Type="VI" URL="../RT SubVIs/AMI PS Config and Open Both.vi"/>
 				<Item Name="AMI PS Parse Status.vi" Type="VI" URL="../RT SubVIs/AMI PS Parse Status.vi"/>
 				<Item Name="AMI PS Reset Both Comms.vi" Type="VI" URL="../RT SubVIs/AMI PS Reset Both Comms.vi"/>
+				<Item Name="AMI PS Reset Comms Conditional.vi" Type="VI" URL="../RT SubVIs/AMI PS Reset Comms Conditional.vi"/>
 				<Item Name="AMI PS Update Ramp Rate.vi" Type="VI" URL="../RT SubVIs/AMI PS Update Ramp Rate.vi"/>
 				<Item Name="AMI PS Update Setpoint.vi" Type="VI" URL="../RT SubVIs/AMI PS Update Setpoint.vi"/>
 				<Item Name="Check Password.vi" Type="VI" URL="../RT SubVIs/Check Password.vi"/>
@@ -1312,7 +1313,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock 32T Handler Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">203</Property>
+				<Property Name="Bld_version.build" Type="Int">205</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Bld_version.minor" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
@@ -1344,10 +1345,9 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">250</Property>
+				<Property Name="Bld_version.build" Type="Int">252</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
-				<Property Name="Bld_version.minor" Type="Int">19</Property>
-				<Property Name="Bld_version.patch" Type="Int">2</Property>
+				<Property Name="Bld_version.minor" Type="Int">20</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1355,7 +1355,7 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{34ADC8EB-F1FE-4182-849C-3C7F97DA8A05}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{39088DB8-3C72-41FA-A653-24BB0C6B7EE3}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
