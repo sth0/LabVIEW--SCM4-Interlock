@@ -1,0 +1,38 @@
+
+[FPGA Config Parameters]
+MGI RWA Section Options=2.0.1 %04Y%02m%02d %02H%02M%S%25u*~|.%d*~|.;*~|.%#_13g
+Ch Scale=<13>1;1;50;19.78125;50.015625;35.765625;1;206.796875;1;1.03125;1.03125;1;1
+
+HTS Shunt Offset (V)=0.00750732421875
+LTS Shunt Offset (V)=-0.010009765625
+Crowbar Loop Time (ms)=1
+Ramp To Zero Loop Time (mSec)=10
+WDT Check Loop Ticks=4000000
+Trip Threshold Currents=<3>0;50;50
+
+Contactor OFF Current=10
+Contactor ON Current=20
+Quench Loop Thresh=1.5
+SW1 Vout Thresh=15
+HTS Current Mismatch=3
+LTS Current Mismatch=5
+DAQ Loop Timer (Ticks)=100000
+Crowbar Reset Countdown Length (ms)=60000
+Helium Low Levels=33
+# Low Readings=3
+Battery Low Warn=450
+Notification Email=NHMFL DCFF Turnover <turnover@magnet.fsu.edu>
+Helium Level #1 VISA Resource=TCPIP0::192.168.4.30::7180::SOCKET
+Helium Level #2 VISA Resource=TCPIP0::192.168.4.31::7180::SOCKET
+LTS Power Supply Control=TCPIP0::192.168.4.10::7185::SOCKET
+HTS Power Supply Control=TCPIP0::192.168.4.11::7185::SOCKET
+Prologix GPIB Address=tcpip::192.168.4.20::1234::socket
+LTS DMM GPIB=23
+HTS DMM GPIB=25
+Crowbar Unlock Safe Limit=3.5
+Logic PWR Thresh=4.5
+DAQ Iterations=4096
+Batt Mon Read Timeout=10000
+Batt Mon Wait Timeout=130000
+Field Diff Max=0.1
+Field Diff Count=10
