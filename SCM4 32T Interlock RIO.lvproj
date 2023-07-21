@@ -37,7 +37,21 @@
 				<Item Name="NI_Data Type.lvlib" Type="Library" URL="/&lt;vilib&gt;/Utility/Data Type/NI_Data Type.lvlib"/>
 			</Item>
 		</Item>
-		<Item Name="Build Specifications" Type="Build"/>
+		<Item Name="Build Specifications" Type="Build">
+			<Item Name="SCM4 32T Interlock cRIO Zip" Type="Zip File">
+				<Property Name="Absolute[0]" Type="Bool">false</Property>
+				<Property Name="BuildName" Type="Str">SCM4 32T Interlock cRIO Zip</Property>
+				<Property Name="Comments" Type="Str"></Property>
+				<Property Name="DestinationID[0]" Type="Str">{50C463FA-5874-4B2E-B3F1-F301FE07AE3A}</Property>
+				<Property Name="DestinationItemCount" Type="Int">1</Property>
+				<Property Name="DestinationName[0]" Type="Str">Destination Directory</Property>
+				<Property Name="IncludedItemCount" Type="Int">1</Property>
+				<Property Name="IncludedItems[0]" Type="Ref">/My Computer</Property>
+				<Property Name="IncludeProject" Type="Bool">true</Property>
+				<Property Name="Path[0]" Type="Path">../../builds/SCM4 32T Interlock RIO/SCM4 32T Interlock cRIO Zip/SCM4 32T Interlock RIO.zip</Property>
+				<Property Name="ZipBase" Type="Str">NI_zipbasedefault</Property>
+			</Item>
+		</Item>
 	</Item>
 	<Item Name="SCM4 Interlock RIO" Type="RT CompactRIO">
 		<Property Name="alias.name" Type="Str">SCM4 Interlock RIO</Property>
@@ -129,6 +143,7 @@ DirectoryIndex index.htm
 			<Item Name="EquaLink-BMS-Users-Manual (2).pdf" Type="Document" URL="../Documentation/EquaLink-BMS-Users-Manual (2).pdf"/>
 			<Item Name="mn-430.pdf" Type="Document" URL="../Documentation/mn-430.pdf"/>
 			<Item Name="Model1700_Rev5.pdf" Type="Document" URL="../Documentation/Model1700_Rev5.pdf"/>
+			<Item Name="nfcli-py35.tar.gz" Type="Document" URL="../Documentation/nfcli-py35.tar.gz"/>
 			<Item Name="Variable list for SCM4-32T Interlock RIO.txt" Type="Document" URL="../Documentation/Variable list for SCM4-32T Interlock RIO.txt"/>
 		</Item>
 		<Item Name="NML Utilties" Type="Folder">
@@ -186,6 +201,7 @@ DirectoryIndex index.htm
 				<Item Name="Interlock RT FPGA Status String.vi" Type="VI" URL="../RT SubVIs/Interlock RT FPGA Status String.vi"/>
 				<Item Name="Interlock RT Get Command and Process.vi" Type="VI" URL="../RT SubVIs/Interlock RT Get Command and Process.vi"/>
 				<Item Name="Interlock RT Globals.vi" Type="VI" URL="../RT SubVIs/Interlock RT Globals.vi"/>
+				<Item Name="Interlock RT Install Packages.vi" Type="VI" URL="../RT SubVIs/Interlock RT Install Packages.vi"/>
 				<Item Name="Interlock RT Launch New Network Connection.vi" Type="VI" URL="../RT SubVIs/Interlock RT Launch New Network Connection.vi"/>
 				<Item Name="Interlock RT Level Error Count Exceeded.vi" Type="VI" URL="../RT SubVIs/Interlock RT Level Error Count Exceeded.vi"/>
 				<Item Name="Interlock RT Load All Values and Start FPGA.vi" Type="VI" URL="../RT SubVIs/Interlock RT Load All Values and Start FPGA.vi"/>
@@ -272,7 +288,6 @@ DirectoryIndex index.htm
 </CLIPDeclarationSet></Property>
 				<Property Name="NI.LV.FPGA.CompileConfigString" Type="Str">cRIO-9064/DEBUG,TRUE;/Clk40/falsefalseFPGA_EXECUTION_MODEFPGA_TARGETFPGA_TARGET_CLASSCRIO_9064FPGA_TARGET_FAMILYZYNQSIMULATE_PDQ_PETFALSESIMULATE_PS_CROWBARFALSETARGET_TYPEFPGA</Property>
 				<Property Name="NI.LV.FPGA.Version" Type="Int">6</Property>
-				<Property Name="niFpga_TopLevelVIID" Type="Path">/Y/Winders LV 20/SCM4 Interlock LV20/FPGA SubVIs/SCM4 Interlock FPGA.vi</Property>
 				<Property Name="Resource Name" Type="Str">RIO0</Property>
 				<Property Name="Target Class" Type="Str">cRIO-9064</Property>
 				<Property Name="Top-Level Timing Source" Type="Str">40 MHz Onboard Clock</Property>
@@ -1176,6 +1191,7 @@ DirectoryIndex index.htm
 			</Item>
 		</Item>
 		<Item Name="PS Driver.lvlib" Type="Library" URL="../../NML Data Acquisition/SCM PS Actor Framework/PS Driver/PS Driver.lvlib"/>
+		<Item Name="SCM4 Interlock Install Prologix Python.vi" Type="VI" URL="../RT SubVIs/SCM4 Interlock Install Prologix Python.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="user.lib" Type="Folder">
 				<Item Name="Array Size(s)__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/lvdata/lvdata.llb/Array Size(s)__ogtk.vi"/>
@@ -1365,7 +1381,7 @@ DirectoryIndex index.htm
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock 32T Handler Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">232</Property>
+				<Property Name="Bld_version.build" Type="Int">237</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Bld_version.minor" Type="Int">2</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
@@ -1397,10 +1413,9 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Interlock RT Host Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">284</Property>
+				<Property Name="Bld_version.build" Type="Int">289</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
-				<Property Name="Bld_version.minor" Type="Int">23</Property>
-				<Property Name="Bld_version.patch" Type="Int">3</Property>
+				<Property Name="Bld_version.minor" Type="Int">24</Property>
 				<Property Name="Destination[0].destName" Type="Str">Destination Directory</Property>
 				<Property Name="Destination[0].path" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Destination[0].path.type" Type="Str">&lt;none&gt;</Property>
@@ -1408,7 +1423,7 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Destination[1].path" Type="Path">/home/lvuser/natinst/bin/data</Property>
 				<Property Name="Destination[1].path.type" Type="Str">&lt;none&gt;</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Source[0].itemID" Type="Str">{2C8D9ADE-BAB7-4377-8F50-049E2553BBEE}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{A793DDAF-B164-44A4-8B93-1F9F79EB9804}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock RT Host.vi</Property>
@@ -1421,7 +1436,10 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Source[3].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[3].itemID" Type="Ref">/SCM4 Interlock RIO/RT Software/SCM4 Interlock 32T Handler.vi</Property>
 				<Property Name="Source[3].type" Type="Str">VI</Property>
-				<Property Name="SourceCount" Type="Int">4</Property>
+				<Property Name="Source[4].destinationIndex" Type="Int">0</Property>
+				<Property Name="Source[4].itemID" Type="Ref">/SCM4 Interlock RIO/Documentation/nfcli-py35.tar.gz</Property>
+				<Property Name="Source[4].sourceInclusion" Type="Str">Include</Property>
+				<Property Name="SourceCount" Type="Int">5</Property>
 			</Item>
 			<Item Name="SCM4 Launch Interlock RT" Type="{69A947D5-514E-4E75-818E-69657C0547D8}">
 				<Property Name="App_copyErrors" Type="Bool">true</Property>
@@ -1441,7 +1459,7 @@ Source Distribution for Interlock RT Host to share globals and circular buffer w
 				<Property Name="Bld_targetDestDir" Type="Path">/home/lvuser/natinst/bin</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCM4 Launch Interlock RT Log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">29</Property>
+				<Property Name="Bld_version.build" Type="Int">31</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Bld_version.minor" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">startup.rtexe</Property>
